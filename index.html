@@ -1,0 +1,2350 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mianwali Coders Academy | Full Stack Web Development Training</title>
+  <meta name="description" content="Mianwali Coders Academy offers a one-year professional Full Stack Web Development Program covering Frontend (HTML5, CSS3, Bootstrap 5, JS, TypeScript, React, Next.js) and MERN Stack (Node.js, Express.js, MongoDB). Learn Today, Build Tomorrow.">
+  <meta name="keywords" content="Mianwali Coders Academy, Full Stack Web Development, MERN Stack, Frontend Development, React.js, Next.js, Node.js, MongoDB, IT Academy Mianwali, Web Development Course Pakistan">
+  <meta name="author" content="Mianwali Coders Academy">
+  <meta name="theme-color" content="#0F172A">
+
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="Mianwali Coders Academy | Full Stack Web Development Training">
+  <meta property="og:description" content="Master Frontend and MERN Stack Development with practical training, real-world projects, and career guidance. One-year program with two 6-month tracks.">
+  <meta property="og:type" content="website">
+  <!-- Editable: Replace with your live domain URL when deployed -->
+  <meta property="og:url" content="https://example.com/">
+  <meta property="og:site_name" content="Mianwali Coders Academy">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+
+  <!-- Google Fonts: Plus Jakarta Sans (headings) + Inter (body) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome 6 Free CDN -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Structured Data: EducationalOrganization (Editable placeholders) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "EducationalOrganization",
+    "name": "Mianwali Coders Academy",
+    "description": "One-year professional Full Stack Web Development training program covering Frontend and MERN Stack development.",
+    "slogan": "Learn Today, Build Tomorrow.",
+    "url": "https://example.com/",
+    "telephone": "+92-300-0000000",
+    "email": "admissions@example.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Editable Academy Street Address",
+      "addressLocality": "Mianwali",
+      "addressRegion": "Punjab",
+      "addressCountry": "PK"
+    },
+    "hasCourse": {
+      "@type": "Course",
+      "name": "One-Year Full Stack Web Development Program",
+      "description": "Comprehensive 12-month training in Frontend (HTML5, CSS3, Bootstrap 5, JavaScript ES6+, TypeScript, React.js, Next.js) and MERN Stack (Node.js, Express.js, MongoDB, REST APIs, JWT Authentication).",
+      "provider": {
+        "@type": "EducationalOrganization",
+        "name": "Mianwali Coders Academy"
+      }
+    }
+  }
+  </script>
+</head>
+<body>
+  <!-- Skip to Main Content (Accessibility) -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- =========================================================
+       A. STICKY RESPONSIVE NAVBAR
+       ========================================================= -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#home" class="brand" aria-label="Mianwali Coders Academy Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="38" height="38" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <rect width="40" height="40" rx="10" fill="#1E293B"/>
+            <rect x="1" y="1" width="38" height="38" rx="9" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1.5"/>
+            <path d="M14.5 13.5L8 20L14.5 26.5" stroke="#38BDF8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M25.5 13.5L32 20L25.5 26.5" stroke="#38BDF8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M22.2 11L17.8 29" stroke="#2563EB" stroke-width="2.6" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Mianwali Coders</span>
+          <span class="brand-sub">Academy</span>
+        </span>
+      </a>
+
+      <!-- Desktop Navigation Links -->
+      <nav class="nav-menu" id="navMenu" aria-label="Primary Navigation">
+        <ul class="nav-list">
+          <li><a href="#home" class="nav-link active">Home</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#courses" class="nav-link">Courses</a></li>
+          <li><a href="#roadmap" class="nav-link">Roadmap</a></li>
+          <li class="nav-dropdown" id="careersDropdown">
+            <button type="button" class="nav-link dropdown-toggle" id="careersDropdownBtn" aria-expanded="false" aria-controls="careersDropdownMenu">
+              Careers <i class="fa-solid fa-chevron-down dropdown-arrow" aria-hidden="true"></i>
+            </button>
+            <ul class="dropdown-menu" id="careersDropdownMenu" role="menu">
+              <li role="none"><a href="#careers" class="dropdown-link" role="menuitem"><i class="fa-solid fa-globe" aria-hidden="true"></i> Career Opportunities</a></li>
+              <li role="none"><a href="#salaries" class="dropdown-link" role="menuitem"><i class="fa-solid fa-chart-line" aria-hidden="true"></i> Salary Guide</a></li>
+              <li role="none"><a href="#skills" class="dropdown-link" role="menuitem"><i class="fa-solid fa-layer-group" aria-hidden="true"></i> Required Skills</a></li>
+            </ul>
+          </li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+        <div class="nav-cta-wrap">
+          <a href="#admission" class="btn btn-primary btn-sm nav-cta">Apply for Admission</a>
+        </div>
+      </nav>
+
+      <!-- Mobile Hamburger Toggle -->
+      <button type="button" class="nav-toggle" id="navToggle" aria-label="Open navigation menu" aria-expanded="false" aria-controls="navMenu">
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+        <span class="hamburger-bar"></span>
+      </button>
+    </div>
+    <div class="nav-overlay" id="navOverlay" aria-hidden="true"></div>
+  </header>
+
+  <main id="main-content">
+
+    <!-- =========================================================
+         B. HERO SECTION (DARK THEME)
+         ========================================================= -->
+    <section class="hero section-dark" id="home">
+      <div class="hero-mesh" aria-hidden="true"></div>
+      <div class="hero-grid-pattern" aria-hidden="true"></div>
+
+      <div class="container hero-grid">
+        <!-- Hero Text Column -->
+        <div class="hero-content reveal">
+          <div class="eyebrow eyebrow-dark">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Learn Today, Build Tomorrow.</span>
+          </div>
+
+          <h1 class="hero-title">
+            Build Your Future in <span class="text-gradient">Web Development</span>
+          </h1>
+
+          <p class="hero-subtitle">
+            Master Frontend and MERN Stack Development with Practical Training, Real-World Projects and Professional Career Guidance.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#courses" class="btn btn-primary btn-lg">
+              <i class="fa-solid fa-compass" aria-hidden="true"></i> Explore Courses
+            </a>
+            <a href="#admission" class="btn btn-outline-light btn-lg">
+              Apply for Admission <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+            </a>
+          </div>
+
+          <ul class="hero-badges" aria-label="Program highlights">
+            <li class="hero-badge"><i class="fa-solid fa-calendar-check" aria-hidden="true"></i> One-Year Professional Program</li>
+            <li class="hero-badge"><i class="fa-solid fa-code-branch" aria-hidden="true"></i> Two Learning Tracks</li>
+            <li class="hero-badge"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i> Practical Project-Based Training</li>
+            <li class="hero-badge"><i class="fa-solid fa-seedling" aria-hidden="true"></i> Beginner Friendly</li>
+            <li class="hero-badge"><i class="fa-solid fa-briefcase" aria-hidden="true"></i> Career-Focused Learning</li>
+          </ul>
+        </div>
+
+        <!-- Hero Right Visual: Styled Code Editor + Terminal + Floating Tech Pills -->
+        <div class="hero-visual reveal reveal-delay-2" aria-label="Interactive code workspace preview illustration">
+          <!-- Replace with assets/images/hero-preview.jpg if using a custom photo later -->
+          <div class="workspace-frame">
+            <!-- Code Editor Window -->
+            <div class="code-window">
+              <div class="window-topbar">
+                <div class="window-dots" aria-hidden="true">
+                  <span class="dot dot-red"></span>
+                  <span class="dot dot-yellow"></span>
+                  <span class="dot dot-green"></span>
+                </div>
+                <div class="window-tabs">
+                  <span class="window-tab active"><i class="fa-brands fa-react" aria-hidden="true"></i> AcademyStack.jsx</span>
+                  <span class="window-tab"><i class="fa-solid fa-server" aria-hidden="true"></i> api.js</span>
+                </div>
+              </div>
+
+              <div class="code-body" aria-hidden="true">
+                <div class="code-line"><span class="ln">01</span><span class="tok-kw">import</span> { <span class="tok-id">buildCareer</span> } <span class="tok-kw">from</span> <span class="tok-str">'@mianwali-coders/core'</span>;</div>
+                <div class="code-line"><span class="ln">02</span></div>
+                <div class="code-line"><span class="ln">03</span><span class="tok-kw">const</span> <span class="tok-fn">program</span> = {</div>
+                <div class="code-line"><span class="ln">04</span>&nbsp;&nbsp;<span class="tok-prop">duration</span>: <span class="tok-str">'12 Months (2 Tracks)'</span>,</div>
+                <div class="code-line"><span class="ln">05</span>&nbsp;&nbsp;<span class="tok-prop">frontend</span>: [<span class="tok-str">'HTML5'</span>, <span class="tok-str">'CSS3'</span>, <span class="tok-str">'React'</span>, <span class="tok-str">'Next.js'</span>],</div>
+                <div class="code-line"><span class="ln">06</span>&nbsp;&nbsp;<span class="tok-prop">backend</span>: [<span class="tok-str">'Node.js'</span>, <span class="tok-str">'Express'</span>, <span class="tok-str">'MongoDB'</span>],</div>
+                <div class="code-line"><span class="ln">07</span>&nbsp;&nbsp;<span class="tok-prop">language</span>: [<span class="tok-str">'JavaScript ES6+'</span>, <span class="tok-str">'TypeScript'</span>],</div>
+                <div class="code-line"><span class="ln">08</span>&nbsp;&nbsp;<span class="tok-prop">projects</span>: <span class="tok-num">8</span>,</div>
+                <div class="code-line"><span class="ln">09</span>};</div>
+                <div class="code-line"><span class="ln">10</span></div>
+                <div class="code-line"><span class="ln">11</span><span class="tok-cm">// Practical training → Real portfolio</span></div>
+                <div class="code-line"><span class="ln">12</span><span class="tok-kw">export default</span> <span class="tok-fn">buildCareer</span>(program);<span class="code-cursor"></span></div>
+              </div>
+            </div>
+
+            <!-- Live Terminal Preview Card -->
+            <div class="terminal-card" aria-hidden="true">
+              <div class="terminal-header">
+                <span><i class="fa-solid fa-terminal"></i> TERMINAL</span>
+                <span class="terminal-status"><span class="pulse-green"></span> Ready</span>
+              </div>
+              <div class="terminal-body">
+                <p><span class="term-prompt">$</span> npm run build:fullstack</p>
+                <p class="term-success"><i class="fa-solid fa-check"></i> Frontend Track (Months 1–6) compiled</p>
+                <p class="term-success"><i class="fa-solid fa-check"></i> MERN Stack API (Months 7–12) connected</p>
+                <p class="term-info"><i class="fa-solid fa-rocket"></i> Career Portfolio &amp; GitHub ready</p>
+              </div>
+            </div>
+
+            <!-- Floating Tech Icon Pills -->
+            <div class="float-pill pill-react" aria-hidden="true">
+              <i class="fa-brands fa-react"></i> React.js
+            </div>
+            <div class="float-pill pill-node" aria-hidden="true">
+              <i class="fa-brands fa-node-js"></i> Node.js
+            </div>
+            <div class="float-pill pill-js" aria-hidden="true">
+              <i class="fa-brands fa-js"></i> ES6+ / TS
+            </div>
+            <div class="float-pill pill-db" aria-hidden="true">
+              <i class="fa-solid fa-database"></i> MongoDB
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         C. ABOUT & WHY CHOOSE OUR ACADEMY (LIGHT THEME)
+         ========================================================= -->
+    <section class="section section-light" id="about">
+      <div class="container">
+        <div class="about-layout">
+          <!-- About Text Column -->
+          <div class="about-content reveal">
+            <span class="eyebrow"><i class="fa-solid fa-building-columns" aria-hidden="true"></i> About Us</span>
+            <h2 class="section-title">About Mianwali Coders Academy</h2>
+            <p class="section-lead">
+              Mianwali Coders Academy is dedicated to providing quality IT education and professional web development training. Our mission is to empower students with modern technical skills, practical experience and career opportunities in the global technology industry.
+            </p>
+
+            <!-- 6 Compact Highlights -->
+            <div class="about-highlights">
+              <div class="highlight-item">
+                <span class="highlight-icon"><i class="fa-solid fa-code" aria-hidden="true"></i></span>
+                <span>Practical Learning</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-icon"><i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i></span>
+                <span>Experienced Instruction</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-icon"><i class="fa-solid fa-layer-group" aria-hidden="true"></i></span>
+                <span>Industry-Relevant Curriculum</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-icon"><i class="fa-solid fa-diagram-project" aria-hidden="true"></i></span>
+                <span>Real-World Projects</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-icon"><i class="fa-solid fa-route" aria-hidden="true"></i></span>
+                <span>Career Preparation</span>
+              </div>
+              <div class="highlight-item">
+                <span class="highlight-icon"><i class="fa-solid fa-handshake-angle" aria-hidden="true"></i></span>
+                <span>Student Support</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- About Visual Mockup Column -->
+          <div class="about-visual reveal reveal-delay-1">
+            <!-- Replace with assets/images/about-academy.jpg when adding a real academy photo -->
+            <div class="about-card-mockup">
+              <div class="about-card-header">
+                <div class="about-card-badge">
+                  <i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Structured Engineering Track
+                </div>
+                <span class="mono-tag">MCA-2026</span>
+              </div>
+              <div class="about-visual-svg" aria-hidden="true">
+                <svg viewBox="0 0 420 210" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Full Stack Architecture Illustration">
+                  <rect width="420" height="210" rx="14" fill="#0F172A"/>
+                  <rect x="22" y="24" width="112" height="162" rx="10" fill="#1E293B" stroke="#334155"/>
+                  <rect x="34" y="40" width="44" height="8" rx="4" fill="#38BDF8"/>
+                  <rect x="34" y="58" width="88" height="22" rx="6" fill="#0F172A" stroke="#2563EB"/>
+                  <text x="46" y="73" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="10" font-weight="600">HTML5 / CSS3</text>
+                  <rect x="34" y="88" width="88" height="22" rx="6" fill="#0F172A" stroke="#334155"/>
+                  <text x="44" y="103" fill="#94A3B8" font-family="Inter, sans-serif" font-size="10">JS ES6+ / TS</text>
+                  <rect x="34" y="118" width="88" height="22" rx="6" fill="#0F172A" stroke="#38BDF8" stroke-opacity="0.7"/>
+                  <text x="46" y="133" fill="#38BDF8" font-family="Inter, sans-serif" font-size="10" font-weight="600">React / Next</text>
+                  <text x="34" y="168" fill="#64748B" font-family="Inter, sans-serif" font-size="9">TRACK 01 • UI</text>
+
+                  <path d="M136 105H160" stroke="#38BDF8" stroke-width="2" stroke-dasharray="4 3"/>
+                  <circle cx="158" cy="105" r="3" fill="#38BDF8"/>
+
+                  <rect x="162" y="48" width="96" height="114" rx="10" fill="#1E293B" stroke="#2563EB"/>
+                  <circle cx="210" cy="84" r="18" fill="#2563EB" fill-opacity="0.2" stroke="#38BDF8"/>
+                  <text x="199" y="88" fill="#FFFFFF" font-family="Inter, sans-serif" font-size="11" font-weight="700">API</text>
+                  <rect x="176" y="114" width="68" height="8" rx="4" fill="#334155"/>
+                  <rect x="184" y="128" width="52" height="8" rx="4" fill="#2563EB"/>
+                  <text x="183" y="150" fill="#94A3B8" font-family="Inter, sans-serif" font-size="9">REST + JWT</text>
+
+                  <path d="M260 105H284" stroke="#38BDF8" stroke-width="2" stroke-dasharray="4 3"/>
+                  <circle cx="282" cy="105" r="3" fill="#38BDF8"/>
+
+                  <rect x="286" y="24" width="112" height="162" rx="10" fill="#1E293B" stroke="#334155"/>
+                  <rect x="298" y="40" width="44" height="8" rx="4" fill="#2563EB"/>
+                  <rect x="298" y="58" width="88" height="22" rx="6" fill="#0F172A" stroke="#334155"/>
+                  <text x="310" y="73" fill="#E2E8F0" font-family="Inter, sans-serif" font-size="10" font-weight="600">Node.js</text>
+                  <rect x="298" y="88" width="88" height="22" rx="6" fill="#0F172A" stroke="#334155"/>
+                  <text x="310" y="103" fill="#94A3B8" font-family="Inter, sans-serif" font-size="10">Express.js</text>
+                  <rect x="298" y="118" width="88" height="22" rx="6" fill="#0F172A" stroke="#10B981" stroke-opacity="0.7"/>
+                  <text x="310" y="133" fill="#34D399" font-family="Inter, sans-serif" font-size="10" font-weight="600">MongoDB</text>
+                  <text x="298" y="168" fill="#64748B" font-family="Inter, sans-serif" font-size="9">TRACK 02 • MERN</text>
+                </svg>
+              </div>
+              <div class="about-card-footer">
+                <div>
+                  <span class="mini-label">Curriculum Flow</span>
+                  <strong>Fundamentals → Deployment</strong>
+                </div>
+                <span class="badge-soft"><i class="fa-solid fa-circle-check" aria-hidden="true"></i> Beginner Friendly</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Academy Info Strip (Clearly Labeled Editable Items) -->
+        <!-- Editable Academy Details: Update values below to match your academy policy -->
+        <div class="info-strip reveal" aria-label="Academy format details">
+          <div class="info-strip-item">
+            <span class="info-strip-icon"><i class="fa-solid fa-chalkboard" aria-hidden="true"></i></span>
+            <div>
+              <span class="info-strip-label">Class Mode <em class="editable-tag">Editable</em></span>
+              <strong>On-Campus / Hybrid</strong>
+            </div>
+          </div>
+          <div class="info-strip-item">
+            <span class="info-strip-icon"><i class="fa-solid fa-language" aria-hidden="true"></i></span>
+            <div>
+              <span class="info-strip-label">Teaching Medium <em class="editable-tag">Editable</em></span>
+              <strong>Urdu + English Explanations</strong>
+            </div>
+          </div>
+          <div class="info-strip-item">
+            <span class="info-strip-icon"><i class="fa-solid fa-laptop" aria-hidden="true"></i></span>
+            <div>
+              <span class="info-strip-label">Lab / Device Note <em class="editable-tag">Editable</em></span>
+              <strong>Confirm PC/Laptop requirement on inquiry</strong>
+            </div>
+          </div>
+        </div>
+
+        <!-- Why Choose Our Academy: 12-Item Responsive Icon Grid -->
+        <div class="subsection-header reveal">
+          <h3 class="subsection-title">Why Choose Our Academy</h3>
+          <p class="subsection-subtitle">Designed around practical engineering habits, consistent mentorship, and measurable skill growth.</p>
+        </div>
+
+        <div class="why-grid">
+          <article class="why-card reveal">
+            <span class="why-icon"><i class="fa-solid fa-keyboard" aria-hidden="true"></i></span>
+            <h4>Practical Hands-On Training</h4>
+            <p>Learn by writing real code in class instead of passive slide lectures.</p>
+          </article>
+          <article class="why-card reveal reveal-delay-1">
+            <span class="why-icon"><i class="fa-solid fa-sitemap" aria-hidden="true"></i></span>
+            <h4>Industry-Relevant Curriculum</h4>
+            <p>Focused on modern tools used by professional web development teams.</p>
+          </article>
+          <article class="why-card reveal reveal-delay-2">
+            <span class="why-icon"><i class="fa-solid fa-cubes" aria-hidden="true"></i></span>
+            <h4>Project-Based Learning</h4>
+            <p>Every major module leads to a working, deployable web application.</p>
+          </article>
+          <article class="why-card reveal reveal-delay-3">
+            <span class="why-icon"><i class="fa-solid fa-user-tie" aria-hidden="true"></i></span>
+            <h4>Experienced Instructor</h4>
+            <p>Guided by a practicing developer with formal training and teaching background.</p>
+          </article>
+          <article class="why-card reveal">
+            <span class="why-icon"><i class="fa-solid fa-users" aria-hidden="true"></i></span>
+            <h4>Small Learning Batches</h4>
+            <p>Individual attention, live Q&amp;A, and direct code review feedback.</p>
+          </article>
+          <article class="why-card reveal reveal-delay-1">
+            <span class="why-icon"><i class="fa-solid fa-list-check" aria-hidden="true"></i></span>
+            <h4>Weekly Assignments</h4>
+            <p>Structured practice tasks to reinforce concepts between class days.</p>
+          </article>
+          <article class="why-card reveal reveal-delay-2">
+            <span class="why-icon"><i class="fa-solid fa-compass" aria-hidden="true"></i></span>
+            <h4>Career Guidance</h4>
+            <p>Clear direction on internships, junior roles, and skill roadmaps.</p>
+          </article>
+          <article class="why-card reveal reveal-delay-3">
+            <span class="why-icon"><i class="fa-solid fa-folder-open" aria-hidden="true"></i></span>
+            <h4>Portfolio Development</h4>
+            <p>Showcase live projects professionally to employers and clients.</p>
+          </article>
+          <article class="why-card reveal">
+            <span class="why-icon"><i class="fa-brands fa-github" aria-hidden="true"></i></span>
+            <h4>GitHub Training</h4>
+            <p>Master version control, commits, branching, and clean repositories.</p>
+          </article>
+          <article class="why-card reveal reveal-delay-1">
+            <span class="why-icon"><i class="fa-solid fa-comments" aria-hidden="true"></i></span>
+            <h4>Interview Preparation</h4>
+            <p>Practice technical questions, JS concepts, and project walkthroughs.</p>
+          </article>
+          <article class="why-card reveal reveal-delay-2">
+            <span class="why-icon"><i class="fa-solid fa-earth-asia" aria-hidden="true"></i></span>
+            <h4>Freelancing Guidance</h4>
+            <p>Understand client communication, proposals, and profile fundamentals.</p>
+          </article>
+          <article class="why-card reveal reveal-delay-3">
+            <span class="why-icon"><i class="fa-solid fa-wand-magic-sparkles" aria-hidden="true"></i></span>
+            <h4>AI-Assisted Development Tools</h4>
+            <p>Learn responsible ways to debug, document, and speed up workflows with AI.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         D. MAIN COURSE SECTION (MUTED LIGHT SURFACE)
+         ========================================================= -->
+    <section class="section section-muted" id="courses">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="eyebrow"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> Training Program</span>
+          <h2 class="section-title">One-Year Full Stack Web Development Program</h2>
+          <p class="section-subtitle">
+            A comprehensive one-year professional training program taking beginners from core web fundamentals to full-stack application development. Students can apply for the <strong>full 1-year program</strong> or choose an <strong>individual 6-month track</strong>.
+          </p>
+        </div>
+
+        <div class="courses-grid">
+          <!-- Course Card 01: Frontend Web Development -->
+          <article class="course-card reveal" data-course-id="frontend">
+            <div class="course-card-top">
+              <div class="course-meta-row">
+                <span class="track-pill">Part 01</span>
+                <span class="duration-pill"><i class="fa-regular fa-clock" aria-hidden="true"></i> First 6 Months</span>
+              </div>
+              <div class="course-title-row">
+                <span class="course-icon frontend-icon" aria-hidden="true"><i class="fa-solid fa-palette"></i></span>
+                <div>
+                  <h3>Frontend Web Development</h3>
+                  <p class="course-tagline">User Interfaces, Responsive Design &amp; Modern JavaScript</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="course-card-body">
+              <div class="course-block">
+                <h4><i class="fa-solid fa-microchip" aria-hidden="true"></i> Technologies Covered</h4>
+                <div class="tag-list">
+                  <span class="tag">HTML5</span>
+                  <span class="tag">CSS3</span>
+                  <span class="tag">Bootstrap 5</span>
+                  <span class="tag">JavaScript ES6+</span>
+                  <span class="tag">TypeScript</span>
+                  <span class="tag">React.js</span>
+                  <span class="tag">Next.js</span>
+                </div>
+              </div>
+
+              <div class="course-block">
+                <h4><i class="fa-solid fa-diagram-project" aria-hidden="true"></i> Practical Projects</h4>
+                <ul class="check-list">
+                  <li>Personal Portfolio Website</li>
+                  <li>Responsive Business Website</li>
+                  <li>Landing Page</li>
+                  <li>Interactive JavaScript Applications</li>
+                  <li>React Dashboard</li>
+                  <li>Next.js Website</li>
+                </ul>
+              </div>
+
+              <div class="course-block">
+                <h4><i class="fa-solid fa-bullseye" aria-hidden="true"></i> Learning Outcomes</h4>
+                <ul class="check-list check-list-blue">
+                  <li>Build responsive websites for mobile, tablet, and desktop</li>
+                  <li>Understand modern JavaScript and TypeScript fundamentals</li>
+                  <li>Develop reusable React components and hooks</li>
+                  <li>Work with REST APIs and dynamic UI states</li>
+                  <li>Create modern, SEO-friendly Next.js applications</li>
+                  <li>Deploy frontend projects live on the web</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="course-card-footer">
+              <div class="career-path-box">
+                <span class="mini-label">Career Path</span>
+                <strong>Frontend Web Developer</strong>
+              </div>
+              <div class="course-actions">
+                <button type="button" class="btn btn-primary" data-open-course="frontend">
+                  <i class="fa-solid fa-circle-info" aria-hidden="true"></i> Learn More
+                </button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Course Card 02: MERN Stack Web Development -->
+          <article class="course-card course-card-featured reveal reveal-delay-1" data-course-id="mern">
+            <div class="course-card-top">
+              <div class="course-meta-row">
+                <span class="track-pill track-pill-accent">Part 02</span>
+                <span class="duration-pill"><i class="fa-regular fa-clock" aria-hidden="true"></i> Next 6 Months</span>
+              </div>
+              <div class="course-title-row">
+                <span class="course-icon mern-icon" aria-hidden="true"><i class="fa-solid fa-server"></i></span>
+                <div>
+                  <h3>MERN Stack Web Development</h3>
+                  <p class="course-tagline">Backend APIs, Databases, Security &amp; Full Stack Apps</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="course-card-body">
+              <div class="course-block">
+                <h4><i class="fa-solid fa-microchip" aria-hidden="true"></i> Technologies Covered</h4>
+                <div class="tag-list">
+                  <span class="tag">Node.js</span>
+                  <span class="tag">Express.js</span>
+                  <span class="tag">MongoDB</span>
+                  <span class="tag">Mongoose</span>
+                  <span class="tag">REST APIs</span>
+                  <span class="tag">JWT Authentication</span>
+                  <span class="tag">Cookies</span>
+                  <span class="tag">Authorization</span>
+                  <span class="tag">Frontend &amp; Backend Integration</span>
+                  <span class="tag">Deployment</span>
+                </div>
+              </div>
+
+              <div class="course-block">
+                <h4><i class="fa-solid fa-diagram-project" aria-hidden="true"></i> Practical Projects</h4>
+                <ul class="check-list">
+                  <li>REST API Application</li>
+                  <li>User Authentication System</li>
+                  <li>Admin Dashboard</li>
+                  <li>Ecommerce Application</li>
+                  <li>Full Stack Management System</li>
+                  <li>Final Professional Full Stack Project</li>
+                </ul>
+              </div>
+
+              <div class="course-block">
+                <h4><i class="fa-solid fa-bullseye" aria-hidden="true"></i> Learning Outcomes</h4>
+                <ul class="check-list check-list-blue">
+                  <li>Develop scalable backend applications with Node &amp; Express</li>
+                  <li>Build and document structured REST APIs</li>
+                  <li>Design and manage MongoDB databases with Mongoose</li>
+                  <li>Implement authentication, cookies, JWT &amp; authorization</li>
+                  <li>Connect frontend interfaces securely with backend APIs</li>
+                  <li>Deploy complete full-stack applications online</li>
+                </ul>
+              </div>
+            </div>
+
+            <div class="course-card-footer">
+              <div class="career-path-box">
+                <span class="mini-label">Career Path</span>
+                <strong>MERN Stack / Full Stack Web Developer</strong>
+              </div>
+              <div class="course-actions">
+                <button type="button" class="btn btn-primary" data-open-course="mern">
+                  <i class="fa-solid fa-circle-info" aria-hidden="true"></i> Learn More
+                </button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="program-track-note reveal">
+          <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+          <span>Flexible Enrollment: Join the complete <strong>12-Month Full Stack Program</strong> (both tracks) or enroll directly in an individual <strong>6-Month Track</strong> based on your current skill level.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         E. INTERACTIVE 12-MONTH COURSE ROADMAP (DARK THEME)
+         ========================================================= -->
+    <section class="section section-dark" id="roadmap">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="eyebrow eyebrow-dark"><i class="fa-solid fa-route" aria-hidden="true"></i> Step-by-Step Journey</span>
+          <h2 class="section-title text-white">12-Month Course Roadmap</h2>
+          <p class="section-subtitle text-light-muted">
+            A structured, month-by-month learning progression moving from web fundamentals to deploying complete full-stack applications.
+          </p>
+        </div>
+
+        <div class="timeline" id="roadmapTimeline">
+          <div class="timeline-line" aria-hidden="true">
+            <div class="timeline-progress" id="timelineProgress"></div>
+          </div>
+
+          <article class="timeline-item timeline-left reveal">
+            <div class="timeline-node" aria-hidden="true"><span>01</span></div>
+            <div class="timeline-card">
+              <span class="timeline-month">Months 1–2</span>
+              <h3>HTML5, CSS3, Bootstrap and Responsive Design</h3>
+              <p>Semantic page structure, modern CSS layouts (Flexbox &amp; Grid), responsive media queries, Bootstrap 5 components, and accessible UI styling.</p>
+              <div class="timeline-tags">
+                <span>HTML5</span><span>CSS3</span><span>Bootstrap 5</span><span>Responsive UI</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item timeline-right reveal">
+            <div class="timeline-node" aria-hidden="true"><span>02</span></div>
+            <div class="timeline-card">
+              <span class="timeline-month">Months 3–4</span>
+              <h3>JavaScript ES6+, DOM, APIs and TypeScript</h3>
+              <p>Core programming logic, modern ES6+ syntax, DOM manipulation, events, asynchronous programming, Fetch API integration, and TypeScript fundamentals.</p>
+              <div class="timeline-tags">
+                <span>JS ES6+</span><span>DOM</span><span>REST APIs</span><span>TypeScript</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item timeline-left reveal">
+            <div class="timeline-node" aria-hidden="true"><span>03</span></div>
+            <div class="timeline-card">
+              <span class="timeline-month">Months 5–6</span>
+              <h3>React.js, React Hooks, Next.js and Frontend Projects</h3>
+              <p>Component-driven development, state and hooks, routing, API data handling, Next.js pages and architecture, plus frontend portfolio project deployment.</p>
+              <div class="timeline-tags">
+                <span>React.js</span><span>Hooks</span><span>Next.js</span><span>Frontend Projects</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item timeline-right reveal">
+            <div class="timeline-node" aria-hidden="true"><span>04</span></div>
+            <div class="timeline-card">
+              <span class="timeline-month">Months 7–8</span>
+              <h3>Node.js, Express.js and REST APIs</h3>
+              <p>Server-side JavaScript runtime, Express routing and middleware, MVC architecture, request validation, error handling, and clean RESTful API design.</p>
+              <div class="timeline-tags">
+                <span>Node.js</span><span>Express.js</span><span>Middleware</span><span>REST APIs</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item timeline-left reveal">
+            <div class="timeline-node" aria-hidden="true"><span>05</span></div>
+            <div class="timeline-card">
+              <span class="timeline-month">Months 9–10</span>
+              <h3>MongoDB, Mongoose, Authentication, JWT and Authorization</h3>
+              <p>NoSQL schema modeling, CRUD operations with Mongoose, password hashing, cookies, JWT token authentication, and role-based route authorization.</p>
+              <div class="timeline-tags">
+                <span>MongoDB</span><span>Mongoose</span><span>JWT Auth</span><span>Authorization</span>
+              </div>
+            </div>
+          </article>
+
+          <article class="timeline-item timeline-right reveal">
+            <div class="timeline-node" aria-hidden="true"><span>06</span></div>
+            <div class="timeline-card">
+              <span class="timeline-month">Months 11–12</span>
+              <h3>Full Stack Projects, GitHub, Deployment, Portfolio and Interview Preparation</h3>
+              <p>End-to-end MERN integration, full-stack capstone project, GitHub workflows, cloud deployment, polished developer portfolio, freelancing basics, and interview prep.</p>
+              <div class="timeline-tags">
+                <span>MERN Capstone</span><span>GitHub</span><span>Deployment</span><span>Interviews</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         F. WHY LEARN WEB DEVELOPMENT — GLOBAL CAREERS (LIGHT THEME)
+         ========================================================= -->
+    <section class="section section-light" id="careers">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="eyebrow"><i class="fa-solid fa-earth-americas" aria-hidden="true"></i> Global Opportunities</span>
+          <h2 class="section-title">Why Learn Web Development?</h2>
+          <p class="section-subtitle">
+            Build valuable digital skills and explore career opportunities in Pakistan and around the world.
+          </p>
+        </div>
+
+        <div class="careers-grid">
+          <!-- Card 1: Pakistan -->
+          <article class="career-card reveal">
+            <div class="career-card-head">
+              <span class="flag-badge" aria-hidden="true">
+                <svg viewBox="0 0 36 24" width="36" height="24" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="36" height="24" rx="3" fill="#01411C"/>
+                  <rect width="9" height="24" fill="#FFFFFF"/>
+                  <circle cx="22.5" cy="12" r="6" fill="#FFFFFF"/>
+                  <circle cx="24.2" cy="10.8" r="5.1" fill="#01411C"/>
+                  <polygon points="26.5,7.2 27.1,9.0 29.0,9.0 27.5,10.1 28.0,11.9 26.5,10.8 25.0,11.9 25.5,10.1 24.0,9.0 25.9,9.0" fill="#FFFFFF"/>
+                </svg>
+              </span>
+              <span class="region-tag">Local Market</span>
+            </div>
+            <h3>Jobs in Pakistan</h3>
+            <p class="career-desc">Software Houses, IT Companies, Startups, and Technology Agencies across major cities and remote teams.</p>
+            <ul class="career-roles">
+              <li>Frontend Developer</li>
+              <li>React.js / Next.js Developer</li>
+              <li>Backend Developer</li>
+              <li>MERN Stack Developer</li>
+              <li>Full Stack Developer</li>
+            </ul>
+          </article>
+
+          <!-- Card 2: UAE -->
+          <article class="career-card reveal reveal-delay-1">
+            <div class="career-card-head">
+              <span class="flag-badge" aria-hidden="true">
+                <svg viewBox="0 0 36 24" width="36" height="24" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="36" height="8" fill="#00732F"/>
+                  <rect y="8" width="36" height="8" fill="#FFFFFF"/>
+                  <rect y="16" width="36" height="8" fill="#000000"/>
+                  <rect width="9.5" height="24" fill="#FF0000"/>
+                </svg>
+              </span>
+              <span class="region-tag">Middle East</span>
+            </div>
+            <h3>Jobs in UAE</h3>
+            <p class="career-desc">Opportunities in Dubai, Abu Dhabi, and other UAE cities across growing digital and enterprise sectors.</p>
+            <ul class="career-roles">
+              <li>Web Developer</li>
+              <li>Frontend / React Developer</li>
+              <li>Backend Developer</li>
+              <li>Full Stack Developer</li>
+              <li>Software Engineer</li>
+            </ul>
+          </article>
+
+          <!-- Card 3: Europe -->
+          <article class="career-card reveal reveal-delay-2">
+            <div class="career-card-head">
+              <span class="flag-badge" aria-hidden="true">
+                <svg viewBox="0 0 36 24" width="36" height="24" xmlns="http://www.w3.org/2000/svg">
+                  <rect width="36" height="24" rx="3" fill="#003399"/>
+                  <circle cx="18" cy="12" r="7" fill="none" stroke="#FFCC00" stroke-width="1.8" stroke-dasharray="1.6 2.07" stroke-linecap="round"/>
+                </svg>
+              </span>
+              <span class="region-tag">International</span>
+            </div>
+            <h3>Jobs in Europe</h3>
+            <p class="career-desc">Demand across Germany, United Kingdom, Netherlands, France, and other European technology hubs.</p>
+            <ul class="career-roles">
+              <li>Frontend Engineer</li>
+              <li>React Developer</li>
+              <li>Node.js Developer</li>
+              <li>Full Stack Engineer</li>
+              <li>Software Developer</li>
+            </ul>
+          </article>
+
+          <!-- Card 4: Freelancing & Remote -->
+          <article class="career-card reveal reveal-delay-3">
+            <div class="career-card-head">
+              <span class="flag-badge flag-badge-icon" aria-hidden="true">
+                <i class="fa-solid fa-laptop-house"></i>
+              </span>
+              <span class="region-tag">Global Remote</span>
+            </div>
+            <h3>Freelancing &amp; Remote Work</h3>
+            <p class="career-desc">Work with international clients and distributed teams directly from your city with flexible online workflows.</p>
+            <ul class="career-roles">
+              <li>Fiverr</li>
+              <li>Upwork</li>
+              <li>Freelancer</li>
+              <li>Direct International Clients</li>
+              <li>Remote Jobs</li>
+            </ul>
+          </article>
+        </div>
+
+        <p class="disclaimer-note reveal">
+          <i class="fa-solid fa-shield-halved" aria-hidden="true"></i>
+          <span><strong>Important Note:</strong> Completing training builds strong foundational and practical skills, but Mianwali Coders Academy does not guarantee jobs, visas, or specific earnings. Career outcomes depend on individual effort, portfolio quality, English/communication skills, and market demand.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         G. WEB DEVELOPER SALARY GUIDE (MUTED LIGHT THEME)
+         ========================================================= -->
+    <section class="section section-muted" id="salaries">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="eyebrow"><i class="fa-solid fa-magnifying-glass-dollar" aria-hidden="true"></i> Market Research</span>
+          <h2 class="section-title">Explore Web Developer Salaries</h2>
+          <p class="section-subtitle">
+            Discover current market salary ranges and earning insights across career levels and international regions via live Google Search.
+          </p>
+        </div>
+
+        <div class="salary-notice reveal">
+          <i class="fa-solid fa-circle-exclamation" aria-hidden="true"></i>
+          <span>We do not display hardcoded or fabricated salary figures. Salaries vary significantly by experience, company size, location, and technical skills. Click <strong>Check Salary</strong> to view live 2026 market results on Google Search.</span>
+        </div>
+
+        <div class="salary-grid">
+          <!-- Panel 1: Pakistan (PKR) -->
+          <article class="salary-card reveal">
+            <div class="salary-card-header">
+              <div>
+                <h3>Pakistan Salary Guide</h3>
+                <p>Current market roles in Pakistan</p>
+              </div>
+              <span class="currency-badge">PKR</span>
+            </div>
+            <ul class="salary-list" id="pakistanSalaryList">
+              <li class="salary-row">
+                <div>
+                  <strong>Web Developer Internship</strong>
+                  <span>Entry training / stipend research</span>
+                </div>
+                <a class="btn-salary js-salary-link" data-query="Web Developer Internship Salary in Pakistan 2026" href="https://www.google.com/search?q=Web%20Developer%20Internship%20Salary%20in%20Pakistan%202026" target="_blank" rel="noopener noreferrer">
+                  Check Salary <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                </a>
+              </li>
+              <li class="salary-row">
+                <div>
+                  <strong>Junior Web Developer</strong>
+                  <span>0–2 years experience</span>
+                </div>
+                <a class="btn-salary js-salary-link" data-query="Junior Web Developer Salary in Pakistan 2026" href="https://www.google.com/search?q=Junior%20Web%20Developer%20Salary%20in%20Pakistan%202026" target="_blank" rel="noopener noreferrer">
+                  Check Salary <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                </a>
+              </li>
+              <li class="salary-row">
+                <div>
+                  <strong>Mid-Level Web Developer</strong>
+                  <span>2–4 years experience</span>
+                </div>
+                <a class="btn-salary js-salary-link" data-query="Mid Level Web Developer Salary in Pakistan 2026" href="https://www.google.com/search?q=Mid%20Level%20Web%20Developer%20Salary%20in%20Pakistan%202026" target="_blank" rel="noopener noreferrer">
+                  Check Salary <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                </a>
+              </li>
+              <li class="salary-row">
+                <div>
+                  <strong>Senior Web Developer</strong>
+                  <span>5+ years experience</span>
+                </div>
+                <a class="btn-salary js-salary-link" data-query="Senior Web Developer Salary in Pakistan 2026" href="https://www.google.com/search?q=Senior%20Web%20Developer%20Salary%20in%20Pakistan%202026" target="_blank" rel="noopener noreferrer">
+                  Check Salary <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                </a>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Panel 2: UAE (AED) -->
+          <article class="salary-card reveal reveal-delay-1">
+            <div class="salary-card-header">
+              <div>
+                <h3>UAE Salary Guide</h3>
+                <p>Dubai, Abu Dhabi &amp; UAE market</p>
+              </div>
+              <span class="currency-badge">AED</span>
+            </div>
+            <ul class="salary-list" id="uaeSalaryList">
+              <li class="salary-row">
+                <div>
+                  <strong>Junior Web Developer</strong>
+                  <span>Entry-level UAE roles</span>
+                </div>
+                <a class="btn-salary js-salary-link" data-query="Junior Web Developer Salary in UAE 2026" href="https://www.google.com/search?q=Junior%20Web%20Developer%20Salary%20in%20UAE%202026" target="_blank" rel="noopener noreferrer">
+                  Check Salary <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                </a>
+              </li>
+              <li class="salary-row">
+                <div>
+                  <strong>Mid-Level Web Developer</strong>
+                  <span>2–4 years experience</span>
+                </div>
+                <a class="btn-salary js-salary-link" data-query="Mid Level Web Developer Salary in UAE 2026" href="https://www.google.com/search?q=Mid%20Level%20Web%20Developer%20Salary%20in%20UAE%202026" target="_blank" rel="noopener noreferrer">
+                  Check Salary <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                </a>
+              </li>
+              <li class="salary-row">
+                <div>
+                  <strong>Senior Web Developer</strong>
+                  <span>5+ years experience</span>
+                </div>
+                <a class="btn-salary js-salary-link" data-query="Senior Web Developer Salary in UAE 2026" href="https://www.google.com/search?q=Senior%20Web%20Developer%20Salary%20in%20UAE%202026" target="_blank" rel="noopener noreferrer">
+                  Check Salary <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                </a>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Panel 3: Europe (Dynamic Country Selector) -->
+          <article class="salary-card reveal">
+            <div class="salary-card-header">
+              <div>
+                <h3>Europe Salary Guide</h3>
+                <p>Select a country to update queries</p>
+              </div>
+              <span class="currency-badge" id="europeCurrencyBadge">EUR</span>
+            </div>
+
+            <div class="salary-select-wrap">
+              <label for="europeCountry" class="sr-only">Select European Country</label>
+              <select id="europeCountry" class="form-control form-control-sm">
+                <option value="Germany" data-currency="EUR">Germany (EUR)</option>
+                <option value="United Kingdom" data-currency="GBP">United Kingdom (GBP)</option>
+                <option value="Netherlands" data-currency="EUR">Netherlands (EUR)</option>
+                <option value="France" data-currency="EUR">France (EUR)</option>
+                <option value="Sweden" data-currency="SEK">Sweden (SEK)</option>
+                <option value="Ireland" data-currency="EUR">Ireland (EUR)</option>
+              </select>
+            </div>
+
+            <ul class="salary-list" id="europeSalaryList">
+              <li class="salary-row">
+                <div>
+                  <strong>Junior Web Developer</strong>
+                  <span class="js-europe-country-label">Germany • EUR</span>
+                </div>
+                <a class="btn-salary js-europe-link" data-level="Junior" href="https://www.google.com/search?q=Junior%20Web%20Developer%20Salary%20in%20Germany%20EUR%202026" target="_blank" rel="noopener noreferrer">
+                  Check Salary <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                </a>
+              </li>
+              <li class="salary-row">
+                <div>
+                  <strong>Mid-Level Web Developer</strong>
+                  <span class="js-europe-country-label">Germany • EUR</span>
+                </div>
+                <a class="btn-salary js-europe-link" data-level="Mid Level" href="https://www.google.com/search?q=Mid%20Level%20Web%20Developer%20Salary%20in%20Germany%20EUR%202026" target="_blank" rel="noopener noreferrer">
+                  Check Salary <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                </a>
+              </li>
+              <li class="salary-row">
+                <div>
+                  <strong>Senior Web Developer</strong>
+                  <span class="js-europe-country-label">Germany • EUR</span>
+                </div>
+                <a class="btn-salary js-europe-link" data-level="Senior" href="https://www.google.com/search?q=Senior%20Web%20Developer%20Salary%20in%20Germany%20EUR%202026" target="_blank" rel="noopener noreferrer">
+                  Check Salary <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                </a>
+              </li>
+            </ul>
+          </article>
+
+          <!-- Panel 4: Freelancing Earnings -->
+          <article class="salary-card reveal reveal-delay-1">
+            <div class="salary-card-header">
+              <div>
+                <h3>Freelancing Earnings</h3>
+                <p>Global marketplaces &amp; remote rates</p>
+              </div>
+              <span class="currency-badge">USD</span>
+            </div>
+            <ul class="salary-list" id="freelanceSalaryList">
+              <li class="salary-row">
+                <div>
+                  <strong>Fiverr Web Developer Earnings</strong>
+                  <span>Project-based gig benchmarks</span>
+                </div>
+                <a class="btn-salary js-salary-link" data-query="Fiverr Web Developer Earnings 2026" href="https://www.google.com/search?q=Fiverr%20Web%20Developer%20Earnings%202026" target="_blank" rel="noopener noreferrer">
+                  Check Salary <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                </a>
+              </li>
+              <li class="salary-row">
+                <div>
+                  <strong>Upwork Web Developer Hourly Rates</strong>
+                  <span>Global freelance hourly rates</span>
+                </div>
+                <a class="btn-salary js-salary-link" data-query="Upwork Web Developer Hourly Rates 2026" href="https://www.google.com/search?q=Upwork%20Web%20Developer%20Hourly%20Rates%202026" target="_blank" rel="noopener noreferrer">
+                  Check Salary <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                </a>
+              </li>
+              <li class="salary-row">
+                <div>
+                  <strong>Remote Full Stack Developer Salaries</strong>
+                  <span>International remote roles</span>
+                </div>
+                <a class="btn-salary js-salary-link" data-query="Remote Full Stack Developer Salaries 2026" href="https://www.google.com/search?q=Remote%20Full%20Stack%20Developer%20Salaries%202026" target="_blank" rel="noopener noreferrer">
+                  Check Salary <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i>
+                </a>
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         H. REQUIRED SKILLS & CAREER PROGRESSION (LIGHT THEME)
+         ========================================================= -->
+    <section class="section section-light" id="skills">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="eyebrow"><i class="fa-solid fa-stairs" aria-hidden="true"></i> Skill Standards</span>
+          <h2 class="section-title">What Skills Do You Need to Become a Web Developer?</h2>
+          <p class="section-subtitle">
+            Understand typical technical and professional expectations from your first internship through senior engineering leadership.
+          </p>
+        </div>
+
+        <!-- 3 Level Cards -->
+        <div class="skills-grid">
+          <article class="skill-level-card reveal">
+            <div class="skill-level-header">
+              <span class="level-badge level-intern">Beginner</span>
+              <h3>Internship Level</h3>
+            </div>
+            <div class="skill-group">
+              <h4>Technical Skills</h4>
+              <div class="tag-list">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">Bootstrap</span>
+                <span class="tag">JS Fundamentals</span>
+                <span class="tag">DOM Manipulation</span>
+                <span class="tag">Basic React.js</span>
+                <span class="tag">Git/GitHub Basics</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <h4>Professional &amp; Portfolio</h4>
+              <ul class="check-list">
+                <li>Computer literacy &amp; willingness to learn</li>
+                <li>Basic problem-solving mindset</li>
+                <li>2–3 basic practice projects</li>
+                <li>Starter portfolio website</li>
+                <li>Clear written &amp; verbal communication</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="skill-level-card skill-level-featured reveal reveal-delay-1">
+            <div class="skill-level-header">
+              <span class="level-badge level-junior">Entry Level</span>
+              <h3>Junior Developer</h3>
+            </div>
+            <div class="skill-group">
+              <h4>Technical Skills</h4>
+              <div class="tag-list">
+                <span class="tag">HTML5 / CSS3</span>
+                <span class="tag">JS ES6+</span>
+                <span class="tag">TypeScript Fundamentals</span>
+                <span class="tag">React.js</span>
+                <span class="tag">Next.js Basics</span>
+                <span class="tag">Node.js Basics</span>
+                <span class="tag">Express.js Basics</span>
+                <span class="tag">MongoDB Basics</span>
+                <span class="tag">REST APIs</span>
+                <span class="tag">Auth Basics</span>
+                <span class="tag">Git / GitHub</span>
+                <span class="tag">Deployment Basics</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <h4>Professional &amp; Portfolio</h4>
+              <ul class="check-list check-list-blue">
+                <li>3–5 completed deployed projects</li>
+                <li>Polished personal developer portfolio</li>
+                <li>Debugging &amp; console troubleshooting</li>
+                <li>Structured problem-solving</li>
+                <li>Teamwork &amp; task accountability</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="skill-level-card reveal reveal-delay-2">
+            <div class="skill-level-header">
+              <span class="level-badge level-senior">Advanced Level</span>
+              <h3>Senior Developer</h3>
+            </div>
+            <div class="skill-group">
+              <h4>Technical Skills</h4>
+              <div class="tag-list">
+                <span class="tag">Advanced JS / TS</span>
+                <span class="tag">Advanced React / Next.js</span>
+                <span class="tag">Advanced Node / Express</span>
+                <span class="tag">MongoDB Optimization</span>
+                <span class="tag">System Design &amp; Architecture</span>
+                <span class="tag">API Security</span>
+                <span class="tag">Performance Optimization</span>
+                <span class="tag">Testing &amp; Debugging</span>
+                <span class="tag">CI/CD</span>
+                <span class="tag">Cloud Services</span>
+                <span class="tag">Scalable Apps</span>
+              </div>
+            </div>
+            <div class="skill-group">
+              <h4>Leadership &amp; Delivery</h4>
+              <ul class="check-list">
+                <li>Code reviews &amp; engineering standards</li>
+                <li>Technical leadership &amp; team management</li>
+                <li>Project planning &amp; estimation</li>
+                <li>Mentoring junior developers</li>
+                <li>Direct client &amp; stakeholder communication</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+
+        <!-- Responsive Skill Comparison Table -->
+        <div class="comparison-wrap reveal">
+          <h3 class="subsection-title">Skill Level Comparison</h3>
+          <div class="table-scroll" role="region" aria-label="Skill level comparison table" tabindex="0">
+            <table class="skills-table">
+              <thead>
+                <tr>
+                  <th scope="col">Core Skill Area</th>
+                  <th scope="col">Internship (Basic)</th>
+                  <th scope="col">Junior (Intermediate)</th>
+                  <th scope="col">Senior (Advanced)</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row">HTML / CSS / UI</th>
+                  <td><span class="pill-level pill-basic">Basic</span> Layouts &amp; Bootstrap</td>
+                  <td><span class="pill-level pill-inter">Intermediate</span> Responsive &amp; Accessible</td>
+                  <td><span class="pill-level pill-adv">Advanced</span> Design Systems &amp; Perf</td>
+                </tr>
+                <tr>
+                  <th scope="row">JavaScript / TypeScript</th>
+                  <td><span class="pill-level pill-basic">Basic</span> Syntax &amp; DOM</td>
+                  <td><span class="pill-level pill-inter">Intermediate</span> ES6+, Async &amp; TS</td>
+                  <td><span class="pill-level pill-adv">Advanced</span> Patterns &amp; Strict TS</td>
+                </tr>
+                <tr>
+                  <th scope="row">React.js / Next.js</th>
+                  <td><span class="pill-level pill-basic">Basic</span> Components &amp; Props</td>
+                  <td><span class="pill-level pill-inter">Intermediate</span> Hooks, APIs &amp; Routing</td>
+                  <td><span class="pill-level pill-adv">Advanced</span> SSR, Caching &amp; Scale</td>
+                </tr>
+                <tr>
+                  <th scope="row">Node.js / Express.js</th>
+                  <td><span class="pill-level pill-basic">Basic</span> Awareness / Intro</td>
+                  <td><span class="pill-level pill-inter">Intermediate</span> REST APIs &amp; Auth</td>
+                  <td><span class="pill-level pill-adv">Advanced</span> Security &amp; Architecture</td>
+                </tr>
+                <tr>
+                  <th scope="row">MongoDB &amp; Databases</th>
+                  <td><span class="pill-level pill-basic">Basic</span> JSON Data Basics</td>
+                  <td><span class="pill-level pill-inter">Intermediate</span> Mongoose CRUD</td>
+                  <td><span class="pill-level pill-adv">Advanced</span> Indexing &amp; Optimization</td>
+                </tr>
+                <tr>
+                  <th scope="row">Git / DevOps / Cloud</th>
+                  <td><span class="pill-level pill-basic">Basic</span> Git Push &amp; Pull</td>
+                  <td><span class="pill-level pill-inter">Intermediate</span> Branches &amp; Deploys</td>
+                  <td><span class="pill-level pill-adv">Advanced</span> CI/CD &amp; Cloud Infra</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Visual Career Progression Stepper -->
+        <div class="stepper-wrap reveal">
+          <h3 class="subsection-title">Typical Career Progression Path</h3>
+          <ol class="career-stepper">
+            <li class="step-item">
+              <span class="step-circle">1</span>
+              <strong>Intern</strong>
+              <span>Foundations &amp; shadowing</span>
+            </li>
+            <li class="step-item">
+              <span class="step-circle">2</span>
+              <strong>Junior Developer</strong>
+              <span>Feature building &amp; fixes</span>
+            </li>
+            <li class="step-item">
+              <span class="step-circle">3</span>
+              <strong>Mid-Level Developer</strong>
+              <span>Independent module ownership</span>
+            </li>
+            <li class="step-item">
+              <span class="step-circle">4</span>
+              <strong>Senior Developer</strong>
+              <span>Architecture &amp; code reviews</span>
+            </li>
+            <li class="step-item step-final">
+              <span class="step-circle"><i class="fa-solid fa-crown" aria-hidden="true"></i></span>
+              <strong>Technical Lead</strong>
+              <span>Strategy &amp; team leadership</span>
+            </li>
+          </ol>
+          <p class="muted-center-note">Note: Specific skill requirements and seniority bands vary by company, team size, and product domain.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         I. ELIGIBILITY, SCHEDULE, STATS & FEE INFO
+         ========================================================= -->
+    <section class="section section-muted" id="program-info">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="eyebrow"><i class="fa-solid fa-clipboard-list" aria-hidden="true"></i> Admissions Overview</span>
+          <h2 class="section-title">Eligibility, Schedule &amp; Fee Information</h2>
+          <p class="section-subtitle">
+            Everything you need to know about joining the batch, weekly study rhythm, and fee inquiries.
+          </p>
+        </div>
+
+        <div class="info-cards-grid">
+          <!-- Eligibility Card -->
+          <article class="detail-card reveal">
+            <div class="detail-card-head">
+              <span class="detail-icon"><i class="fa-solid fa-user-check" aria-hidden="true"></i></span>
+              <h3>Eligibility &amp; Admission Requirements</h3>
+            </div>
+            <ul class="check-list check-list-blue">
+              <li>Minimum Qualification: <strong>Matriculation</strong></li>
+              <li>Basic computer knowledge preferred</li>
+              <li>No previous programming experience required</li>
+              <li>Commitment to regular classes, weekly assignments, and practical projects</li>
+            </ul>
+          </article>
+
+          <!-- Duration & Weekly Timetable Card -->
+          <article class="detail-card detail-card-wide reveal reveal-delay-1">
+            <div class="detail-card-head">
+              <span class="detail-icon"><i class="fa-solid fa-calendar-days" aria-hidden="true"></i></span>
+              <div>
+                <h3>Duration &amp; Weekly Timetable</h3>
+                <p class="detail-meta">1 Year / 12 Months &bull; 3 Days/Week &bull; 2 Hours/Day (6 hrs/week)</p>
+              </div>
+            </div>
+            <div class="timetable-grid" role="list" aria-label="Weekly class schedule">
+              <div class="day-pill day-class" role="listitem">
+                <span class="day-name">Mon</span>
+                <strong>Class</strong>
+                <small>2 hrs</small>
+              </div>
+              <div class="day-pill day-off" role="listitem">
+                <span class="day-name">Tue</span>
+                <strong>Off</strong>
+                <small>Self Study</small>
+              </div>
+              <div class="day-pill day-class" role="listitem">
+                <span class="day-name">Wed</span>
+                <strong>Class</strong>
+                <small>2 hrs</small>
+              </div>
+              <div class="day-pill day-off" role="listitem">
+                <span class="day-name">Thu</span>
+                <strong>Off</strong>
+                <small>Assignments</small>
+              </div>
+              <div class="day-pill day-class" role="listitem">
+                <span class="day-name">Fri</span>
+                <strong>Class</strong>
+                <small>2 hrs</small>
+              </div>
+              <div class="day-pill day-weekend" role="listitem">
+                <span class="day-name">Sat</span>
+                <strong>Off</strong>
+                <small>Practice</small>
+              </div>
+              <div class="day-pill day-weekend" role="listitem">
+                <span class="day-name">Sun</span>
+                <strong>Off</strong>
+                <small>Rest</small>
+              </div>
+            </div>
+            <p class="timetable-note">
+              Off days are intentionally scheduled for self-study, home coding practice, and completing weekly assignments so concepts stick effectively.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Animated Dark Stats Bar -->
+    <section class="stats-bar section-dark" id="stats" aria-label="Program key numbers">
+      <div class="container">
+        <div class="stats-grid">
+          <div class="stat-item reveal">
+            <span class="stat-number" data-count="12">0</span>
+            <span class="stat-label">Months</span>
+          </div>
+          <div class="stat-item reveal reveal-delay-1">
+            <span class="stat-number" data-count="2">0</span>
+            <span class="stat-label">Learning Tracks</span>
+          </div>
+          <div class="stat-item reveal reveal-delay-2">
+            <span class="stat-number" data-count="3">0</span>
+            <span class="stat-label">Classes Per Week</span>
+          </div>
+          <div class="stat-item reveal reveal-delay-3">
+            <span class="stat-number" data-count="2">0</span>
+            <span class="stat-label">Hours Per Class</span>
+          </div>
+          <div class="stat-item reveal reveal-delay-4">
+            <span class="stat-number" data-count="312">0</span>
+            <span class="stat-label">Scheduled Classroom Hours</span>
+            <small class="stat-footnote">52-week estimate, excluding public holidays/breaks</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fee Structure Card Section (No Invented Numbers) -->
+    <section class="section section-muted fee-section">
+      <div class="container">
+        <!-- Editable Fee Details: Replace labels below with your official approved fee policy -->
+        <article class="fee-card reveal">
+          <div class="fee-card-content">
+            <span class="eyebrow"><i class="fa-solid fa-wallet" aria-hidden="true"></i> Fee Structure &amp; Installments</span>
+            <h3>Transparent Fee Details Available on Inquiry</h3>
+            <p>Confirm the latest batch fee schedule, installment options, and available concessions directly with the academy office.</p>
+            <div class="fee-rows">
+              <div class="fee-item">
+                <span>Full Program Fee <em class="editable-tag">Editable</em></span>
+                <strong>Contact office for current 12-month fee</strong>
+              </div>
+              <div class="fee-item">
+                <span>Monthly Installment Option <em class="editable-tag">Editable</em></span>
+                <strong>Available — confirm schedule on WhatsApp</strong>
+              </div>
+              <div class="fee-item">
+                <span>Scholarship / Group Discount <em class="editable-tag">Editable</em></span>
+                <strong>Ask about merit or group enrollment options</strong>
+              </div>
+            </div>
+          </div>
+          <div class="fee-card-cta">
+            <!-- CHANGE_THIS: Replace placeholder number inside js/script.js WHATSAPP_NUMBER -->
+            <a href="https://wa.me/923000000000?text=Assalam-o-Alaikum%2C%20I%20would%20like%20to%20ask%20about%20the%20fee%20details%20for%20the%20Full%20Stack%20Web%20Development%20Program%20at%20Mianwali%20Coders%20Academy." class="btn btn-whatsapp btn-lg js-whatsapp-link" data-wa-message="Assalam-o-Alaikum, I would like to ask about the fee details for the Full Stack Web Development Program at Mianwali Coders Academy." target="_blank" rel="noopener noreferrer">
+              <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Ask Fee Details on WhatsApp
+            </a>
+            <a href="#admission" class="btn btn-outline-dark btn-lg">Apply Online</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         J. STUDENT PROJECTS SHOWCASE (LIGHT THEME)
+         ========================================================= -->
+    <section class="section section-light" id="projects">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="eyebrow"><i class="fa-solid fa-rocket" aria-hidden="true"></i> Hands-On Portfolio</span>
+          <h2 class="section-title">Learn by Building Real-World Projects</h2>
+          <p class="section-subtitle">
+            Build 8 structured, portfolio-ready applications spanning responsive UI design, JavaScript interactivity, React dashboards, and full-stack MERN systems.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <!-- Project 1 -->
+          <article class="project-card reveal">
+            <!-- Replace with assets/images/project-1.jpg -->
+            <div class="project-preview preview-portfolio" aria-hidden="true">
+              <div class="mock-browser-bar"><span></span><span></span><span></span></div>
+              <div class="mock-hero">
+                <div class="mock-avatar"></div>
+                <div class="mock-lines"><span></span><span></span></div>
+              </div>
+              <div class="mock-tiles"><span></span><span></span><span></span></div>
+            </div>
+            <div class="project-body">
+              <span class="project-cat">Frontend &bull; Track 01</span>
+              <h3>Personal Portfolio Website</h3>
+              <p>Responsive developer showcase with smooth navigation, projects gallery, and contact integration.</p>
+              <div class="tag-list tag-list-sm">
+                <span class="tag">HTML5</span><span class="tag">CSS3</span><span class="tag">JavaScript</span>
+              </div>
+              <button type="button" class="btn-link" data-open-project="portfolio">
+                View Project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal reveal-delay-1">
+            <!-- Replace with assets/images/project-2.jpg -->
+            <div class="project-preview preview-business" aria-hidden="true">
+              <div class="mock-browser-bar"><span></span><span></span><span></span></div>
+              <div class="mock-biz-banner"></div>
+              <div class="mock-biz-cols"><span></span><span></span></div>
+            </div>
+            <div class="project-body">
+              <span class="project-cat">Frontend &bull; Track 01</span>
+              <h3>Responsive Business Website</h3>
+              <p>Multi-section corporate site with services grid, testimonials layout, and mobile-first styling.</p>
+              <div class="tag-list tag-list-sm">
+                <span class="tag">HTML5</span><span class="tag">Bootstrap 5</span><span class="tag">CSS3</span>
+              </div>
+              <button type="button" class="btn-link" data-open-project="business">
+                View Project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal reveal-delay-2">
+            <!-- Replace with assets/images/project-3.jpg -->
+            <div class="project-preview preview-ecom-fe" aria-hidden="true">
+              <div class="mock-browser-bar"><span></span><span></span><span></span></div>
+              <div class="mock-shop-grid">
+                <div></div><div></div><div></div><div></div>
+              </div>
+            </div>
+            <div class="project-body">
+              <span class="project-cat">Frontend &bull; Track 01</span>
+              <h3>Ecommerce Frontend</h3>
+              <p>Modern storefront UI featuring category filtering, product detail view, and shopping cart state.</p>
+              <div class="tag-list tag-list-sm">
+                <span class="tag">React.js</span><span class="tag">API</span><span class="tag">CSS3</span>
+              </div>
+              <button type="button" class="btn-link" data-open-project="ecom-frontend">
+                View Project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project-card reveal reveal-delay-3">
+            <!-- Replace with assets/images/project-4.jpg -->
+            <div class="project-preview preview-dashboard" aria-hidden="true">
+              <div class="mock-dash-side"><span></span><span></span><span></span></div>
+              <div class="mock-dash-main">
+                <div class="mock-chart-bars">
+                  <i style="height:40%"></i><i style="height:75%"></i><i style="height:55%"></i><i style="height:90%"></i><i style="height:68%"></i>
+                </div>
+              </div>
+            </div>
+            <div class="project-body">
+              <span class="project-cat">Frontend &bull; Track 01</span>
+              <h3>React Admin Dashboard</h3>
+              <p>Interactive analytics dashboard with reusable cards, searchable data tables, and responsive sidebar.</p>
+              <div class="tag-list tag-list-sm">
+                <span class="tag">React.js</span><span class="tag">TypeScript</span><span class="tag">Hooks</span>
+              </div>
+              <button type="button" class="btn-link" data-open-project="react-dashboard">
+                View Project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="project-card reveal">
+            <!-- Replace with assets/images/project-5.jpg -->
+            <div class="project-preview preview-school" aria-hidden="true">
+              <div class="mock-browser-bar"><span></span><span></span><span></span></div>
+              <div class="mock-table">
+                <span></span><span></span><span></span><span></span>
+              </div>
+            </div>
+            <div class="project-body">
+              <span class="project-cat">Full Stack &bull; Track 02</span>
+              <h3>School Management System</h3>
+              <p>Structured records portal for student enrollment, classes, attendance logs, and teacher views.</p>
+              <div class="tag-list tag-list-sm">
+                <span class="tag">Node.js</span><span class="tag">Express.js</span><span class="tag">MongoDB</span>
+              </div>
+              <button type="button" class="btn-link" data-open-project="school-system">
+                View Project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 6 -->
+          <article class="project-card reveal reveal-delay-1">
+            <!-- Replace with assets/images/project-6.jpg -->
+            <div class="project-preview preview-tasks" aria-hidden="true">
+              <div class="mock-kanban">
+                <div><i></i><i></i></div>
+                <div><i></i><i></i><i></i></div>
+                <div><i></i></div>
+              </div>
+            </div>
+            <div class="project-body">
+              <span class="project-cat">Full Stack &bull; Track 02</span>
+              <h3>Task Management Application</h3>
+              <p>CRUD productivity app with user authentication, status filtering, priorities, and persistent database storage.</p>
+              <div class="tag-list tag-list-sm">
+                <span class="tag">React.js</span><span class="tag">JWT</span><span class="tag">REST API</span>
+              </div>
+              <button type="button" class="btn-link" data-open-project="task-app">
+                View Project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 7 -->
+          <article class="project-card reveal reveal-delay-2">
+            <!-- Replace with assets/images/project-7.jpg -->
+            <div class="project-preview preview-mern-ecom" aria-hidden="true">
+              <div class="mock-browser-bar"><span></span><span></span><span></span></div>
+              <div class="mock-mern-layout">
+                <div class="mock-mern-card"></div>
+                <div class="mock-mern-meta"><span></span><span></span><i class="mock-buy"></i></div>
+              </div>
+            </div>
+            <div class="project-body">
+              <span class="project-cat">Full Stack &bull; Track 02</span>
+              <h3>MERN Stack Ecommerce Application</h3>
+              <p>End-to-end store with product CRUD, authentication, order workflows, and role-protected admin controls.</p>
+              <div class="tag-list tag-list-sm">
+                <span class="tag">MongoDB</span><span class="tag">Express</span><span class="tag">React</span><span class="tag">Node</span>
+              </div>
+              <button type="button" class="btn-link" data-open-project="mern-ecom">
+                View Project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </button>
+            </div>
+          </article>
+
+          <!-- Project 8 -->
+          <article class="project-card reveal reveal-delay-3">
+            <!-- Replace with assets/images/project-8.jpg -->
+            <div class="project-preview preview-capstone" aria-hidden="true">
+              <div class="mock-browser-bar"><span></span><span></span><span></span></div>
+              <div class="mock-cap-center">
+                <i class="fa-solid fa-trophy"></i>
+                <span>CAPSTONE</span>
+              </div>
+            </div>
+            <div class="project-body">
+              <span class="project-cat">Capstone &bull; Months 11–12</span>
+              <h3>Complete Full Stack Final Year Project</h3>
+              <p>Production-structured deployed capstone combining frontend UX, secure backend APIs, and cloud database hosting.</p>
+              <div class="tag-list tag-list-sm">
+                <span class="tag">Next.js</span><span class="tag">Node.js</span><span class="tag">MongoDB</span><span class="tag">GitHub</span>
+              </div>
+              <button type="button" class="btn-link" data-open-project="capstone">
+                View Project <i class="fa-solid fa-arrow-right" aria-hidden="true"></i>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         K. CERTIFICATES & LEARNING OUTCOMES (MUTED LIGHT THEME)
+         ========================================================= -->
+    <section class="section section-muted" id="certificates">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="eyebrow"><i class="fa-solid fa-award" aria-hidden="true"></i> Recognition</span>
+          <h2 class="section-title">Certificates &amp; Learning Outcomes</h2>
+          <p class="section-subtitle">
+            Earn structured milestone certificates recognizing practical assessment and project completion.
+          </p>
+        </div>
+
+        <div class="certificates-grid">
+          <!-- Certificate 1 -->
+          <article class="certificate-card reveal">
+            <div class="cert-border">
+              <div class="cert-top">
+                <span class="cert-brand">Mianwali Coders Academy</span>
+                <span class="cert-seal"><i class="fa-solid fa-certificate" aria-hidden="true"></i></span>
+              </div>
+              <p class="cert-kicker">Certificate of Completion &bull; Track 01</p>
+              <h3>Frontend Web Developer Certificate</h3>
+              <div class="cert-divider" aria-hidden="true"></div>
+              <p class="cert-recipient-line">Awarded Upon Successful Completion</p>
+              <p class="cert-detail">Issued after completing the <strong>first 6 months</strong> covering HTML5, CSS3, Bootstrap 5, JavaScript ES6+, TypeScript, React.js, Next.js, and practical assessment.</p>
+              <div class="cert-footer">
+                <span><small>Milestone</small><strong>6 Months + Assessment</strong></span>
+                <span class="cert-badge-pill">Track 01</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Certificate 2 -->
+          <article class="certificate-card cert-card-dark reveal reveal-delay-1">
+            <div class="cert-border">
+              <div class="cert-top">
+                <span class="cert-brand">Mianwali Coders Academy</span>
+                <span class="cert-seal cert-seal-gold"><i class="fa-solid fa-award" aria-hidden="true"></i></span>
+              </div>
+              <p class="cert-kicker">Certificate of Completion &bull; Full Program</p>
+              <h3>MERN Stack Web Developer Certificate</h3>
+              <div class="cert-divider" aria-hidden="true"></div>
+              <p class="cert-recipient-line">Awarded Upon Successful Completion</p>
+              <p class="cert-detail">Issued after completing the <strong>full 1-year program</strong> covering Node.js, Express.js, MongoDB, Mongoose, REST APIs, JWT Authentication, deployment, and the final project.</p>
+              <div class="cert-footer">
+                <span><small>Milestone</small><strong>12 Months + Final Project</strong></span>
+                <span class="cert-badge-pill cert-badge-gold">Full Stack</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <p class="disclaimer-note reveal">
+          <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+          <span><strong>Note:</strong> Certificates are subject to course completion, attendance requirements, and passing the practical project assessment. Mockups above are visual previews.</span>
+        </p>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         L. INSTRUCTOR PROFILE SECTION (LIGHT THEME)
+         ========================================================= -->
+    <section class="section section-light" id="instructor">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="eyebrow"><i class="fa-solid fa-chalkboard-user" aria-hidden="true"></i> Your Mentor</span>
+          <h2 class="section-title">Learn From an Experienced Developer</h2>
+          <p class="section-subtitle">
+            Direct technical mentorship focused on practical coding fundamentals and real-world software delivery.
+          </p>
+        </div>
+
+        <!-- Editable Instructor Profile: Any field below can be updated or replaced -->
+        <article class="instructor-card reveal">
+          <div class="instructor-avatar-col">
+            <!-- Replace with assets/images/instructor.jpg when ready -->
+            <div class="instructor-avatar" aria-label="Azizullah portrait placeholder">
+              <span>A</span>
+            </div>
+            <span class="instructor-role-pill">Lead Instructor</span>
+          </div>
+
+          <div class="instructor-info-col">
+            <div class="instructor-head">
+              <h3>Azizullah</h3>
+              <p class="instructor-title">Full Stack &amp; MERN Stack Web Developer</p>
+            </div>
+
+            <p class="instructor-bio">
+              Full Stack &amp; MERN Stack Web Development training graduate from Saylani Mass IT Training (SMIT), Karachi; 1 year of teaching experience at Saylani; Freelance Web Developer.
+            </p>
+
+            <div class="instructor-highlights">
+              <div class="inst-meta"><i class="fa-solid fa-graduation-cap" aria-hidden="true"></i> SMIT Karachi Graduate</div>
+              <div class="inst-meta"><i class="fa-solid fa-person-chalkboard" aria-hidden="true"></i> 1 Year Teaching Experience</div>
+              <div class="inst-meta"><i class="fa-solid fa-laptop-code" aria-hidden="true"></i> Freelance Web Developer</div>
+            </div>
+
+            <div class="instructor-skills">
+              <h4>Core Technologies</h4>
+              <div class="tag-list">
+                <span class="tag">HTML5</span>
+                <span class="tag">CSS3</span>
+                <span class="tag">Bootstrap</span>
+                <span class="tag">JavaScript</span>
+                <span class="tag">TypeScript</span>
+                <span class="tag">React.js</span>
+                <span class="tag">Redux Toolkit</span>
+                <span class="tag">Next.js</span>
+                <span class="tag">Node.js</span>
+                <span class="tag">Express.js</span>
+                <span class="tag">MongoDB</span>
+                <span class="tag">PostgreSQL</span>
+                <span class="tag">Firebase</span>
+              </div>
+            </div>
+
+            <div class="instructor-links">
+              <a href="https://azizullahaziz-portfolio.vercel.app/" class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer">
+                <i class="fa-solid fa-globe" aria-hidden="true"></i> Portfolio
+              </a>
+              <a href="https://github.com/AzizullahCodes" class="btn btn-outline-dark btn-sm" target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub
+              </a>
+              <!-- Editable Placeholder: Replace # with your verified LinkedIn profile URL -->
+              <a href="https://www.linkedin.com/" class="btn btn-outline-dark btn-sm" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (editable placeholder link)">
+                <i class="fa-brands fa-linkedin" aria-hidden="true"></i> LinkedIn <small>(Editable)</small>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         M. TESTIMONIALS SECTION (MUTED LIGHT THEME)
+         ========================================================= -->
+    <section class="section section-muted" id="testimonials">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="eyebrow"><i class="fa-solid fa-quote-left" aria-hidden="true"></i> Student Feedback</span>
+          <h2 class="section-title">What Our Students Say</h2>
+          <p class="section-subtitle">
+            Reserved layout slots ready to showcase verified feedback from academy graduates.
+          </p>
+        </div>
+
+        <div class="testimonials-grid">
+          <!-- Editable Testimonial Slot 1 -->
+          <article class="testimonial-card reveal">
+            <span class="sample-badge">Sample Layout — Replace with authentic student reviews</span>
+            <div class="stars-ui" aria-label="5-star rating placeholder">
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+            </div>
+            <blockquote class="testimonial-quote">
+              "[Insert verified student review describing their learning experience, practical projects, and classroom guidance here.]"
+            </blockquote>
+            <div class="testimonial-author">
+              <span class="author-avatar" aria-hidden="true">S1</span>
+              <div>
+                <strong>Student Name Placeholder</strong>
+                <span>Frontend Web Development Track</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Editable Testimonial Slot 2 -->
+          <article class="testimonial-card reveal reveal-delay-1">
+            <span class="sample-badge">Sample Layout — Replace with authentic student reviews</span>
+            <div class="stars-ui" aria-label="5-star rating placeholder">
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+            </div>
+            <blockquote class="testimonial-quote">
+              "[Insert verified student review highlighting MERN Stack projects, assignments, and GitHub workflow practice here.]"
+            </blockquote>
+            <div class="testimonial-author">
+              <span class="author-avatar" aria-hidden="true">S2</span>
+              <div>
+                <strong>Student Name Placeholder</strong>
+                <span>MERN Stack Web Development Track</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Editable Testimonial Slot 3 -->
+          <article class="testimonial-card reveal reveal-delay-2">
+            <span class="sample-badge">Sample Layout — Replace with authentic student reviews</span>
+            <div class="stars-ui" aria-label="5-star rating placeholder">
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+              <i class="fa-solid fa-star" aria-hidden="true"></i>
+            </div>
+            <blockquote class="testimonial-quote">
+              "[Insert verified student review explaining how the full-year program prepared them for internships or freelancing here.]"
+            </blockquote>
+            <div class="testimonial-author">
+              <span class="author-avatar" aria-hidden="true">S3</span>
+              <div>
+                <strong>Student Name Placeholder</strong>
+                <span>Full Stack 1-Year Program</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         N. ONLINE ADMISSION FORM (LIGHT THEME)
+         ========================================================= -->
+    <section class="section section-light" id="admission">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="eyebrow"><i class="fa-solid fa-file-signature" aria-hidden="true"></i> Online Admission</span>
+          <h2 class="section-title">Start Your Learning Journey</h2>
+          <p class="section-subtitle">
+            Complete the admission inquiry form below to validate your application details and send them directly via WhatsApp.
+          </p>
+        </div>
+
+        <div class="admission-wrapper reveal">
+          <!-- Validation Alert Summary (Screen Reader Friendly) -->
+          <div id="formStatus" class="form-status" role="status" aria-live="polite" hidden></div>
+
+          <form id="admissionForm" class="admission-form" novalidate>
+            <div class="form-grid">
+              <!-- Full Name -->
+              <div class="form-group">
+                <label for="fullName">Full Name <span class="req">*</span></label>
+                <input type="text" id="fullName" name="fullName" class="form-control" placeholder="e.g., Muhammad Ali" autocomplete="name" required>
+                <span class="field-error" id="error-fullName" aria-live="polite"></span>
+              </div>
+
+              <!-- Father's Name -->
+              <div class="form-group">
+                <label for="fatherName">Father's Name <span class="req">*</span></label>
+                <input type="text" id="fatherName" name="fatherName" class="form-control" placeholder="e.g., Ahmed Khan" required>
+                <span class="field-error" id="error-fatherName" aria-live="polite"></span>
+              </div>
+
+              <!-- Email -->
+              <div class="form-group">
+                <label for="email">Email Address <span class="req">*</span></label>
+                <input type="email" id="email" name="email" class="form-control" placeholder="you@example.com" autocomplete="email" required>
+                <span class="field-error" id="error-email" aria-live="polite"></span>
+              </div>
+
+              <!-- Phone -->
+              <div class="form-group">
+                <label for="phone">Phone Number <span class="req">*</span></label>
+                <input type="tel" id="phone" name="phone" class="form-control" placeholder="03XX-XXXXXXX" autocomplete="tel" required>
+                <small class="field-hint">Format: 03XX-XXXXXXX, 03XXXXXXXXX, or +92 3XX XXXXXXX</small>
+                <span class="field-error" id="error-phone" aria-live="polite"></span>
+              </div>
+
+              <!-- WhatsApp -->
+              <div class="form-group">
+                <div class="label-with-check">
+                  <label for="whatsapp">WhatsApp Number <span class="req">*</span></label>
+                  <label class="checkbox-inline" for="sameAsPhone">
+                    <input type="checkbox" id="sameAsPhone" name="sameAsPhone">
+                    <span>Same as Phone Number</span>
+                  </label>
+                </div>
+                <input type="tel" id="whatsapp" name="whatsapp" class="form-control" placeholder="03XX-XXXXXXX" required>
+                <span class="field-error" id="error-whatsapp" aria-live="polite"></span>
+              </div>
+
+              <!-- City -->
+              <div class="form-group">
+                <label for="city">City <span class="req">*</span></label>
+                <input type="text" id="city" name="city" class="form-control" placeholder="e.g., Mianwali" autocomplete="address-level2" required>
+                <span class="field-error" id="error-city" aria-live="polite"></span>
+              </div>
+
+              <!-- Education Qualification -->
+              <div class="form-group">
+                <label for="qualification">Education Qualification <span class="req">*</span></label>
+                <input type="text" id="qualification" name="qualification" class="form-control" placeholder="e.g., Matric / Intermediate / BS" required>
+                <span class="field-error" id="error-qualification" aria-live="polite"></span>
+              </div>
+
+              <!-- Selected Course -->
+              <div class="form-group">
+                <label for="selectedCourse">Selected Course <span class="req">*</span></label>
+                <select id="selectedCourse" name="selectedCourse" class="form-control" required>
+                  <option value="">-- Select a Program / Track --</option>
+                  <option value="Full 1-Year Full Stack Program">Full 1-Year Full Stack Program (12 Months)</option>
+                  <option value="Frontend Web Development Only — 6 Months">Frontend Web Development Only — 6 Months</option>
+                  <option value="MERN Stack Web Development Only — 6 Months">MERN Stack Web Development Only — 6 Months</option>
+                </select>
+                <span class="field-error" id="error-selectedCourse" aria-live="polite"></span>
+              </div>
+
+              <!-- Previous Programming Experience -->
+              <div class="form-group">
+                <label for="experience">Previous Programming Experience</label>
+                <select id="experience" name="experience" class="form-control">
+                  <option value="None / Beginner">None / Beginner</option>
+                  <option value="Basic">Basic</option>
+                  <option value="Intermediate">Intermediate</option>
+                </select>
+                <span class="field-error" id="error-experience" aria-live="polite"></span>
+              </div>
+
+              <!-- Preferred Batch (Editable) -->
+              <div class="form-group">
+                <label for="batch">Preferred Batch <em class="editable-tag">Editable</em></label>
+                <select id="batch" name="batch" class="form-control">
+                  <option value="Morning">Morning</option>
+                  <option value="Afternoon">Afternoon</option>
+                  <option value="Evening">Evening</option>
+                </select>
+                <span class="field-error" id="error-batch" aria-live="polite"></span>
+              </div>
+
+              <!-- Message / Questions -->
+              <div class="form-group form-group-full">
+                <label for="message">Message / Questions <span class="optional-tag">(Optional)</span></label>
+                <textarea id="message" name="message" class="form-control" rows="4" placeholder="Any questions about class timings, laptop requirements, or fees?"></textarea>
+              </div>
+            </div>
+
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary btn-lg">
+                <i class="fa-solid fa-paper-plane" aria-hidden="true"></i> Submit Application Preview
+              </button>
+              <button type="reset" class="btn btn-outline-dark btn-lg" id="resetFormBtn">Reset Form</button>
+            </div>
+
+            <p class="form-prototype-note">
+              <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+              Prototype Notice: This form validates locally in your browser. Backend database saving is not connected yet — after submitting you can send your formatted details directly via WhatsApp.
+            </p>
+          </form>
+
+          <!-- Confirmation Summary Card (Hidden until valid submit) -->
+          <div id="formConfirmation" class="confirmation-card" hidden aria-live="polite">
+            <div class="confirm-head">
+              <span class="confirm-icon"><i class="fa-solid fa-circle-check" aria-hidden="true"></i></span>
+              <div>
+                <h3>Application Summary Ready</h3>
+                <p><strong>Demo Preview:</strong> Form validated locally — backend storage is not connected yet.</p>
+              </div>
+            </div>
+
+            <dl class="summary-grid" id="summaryDetails"></dl>
+
+            <div class="confirm-actions">
+              <a href="#" id="sendWhatsAppAppBtn" class="btn btn-whatsapp btn-lg" target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Send This Application on WhatsApp
+              </a>
+              <button type="button" id="editApplicationBtn" class="btn btn-outline-dark btn-lg">
+                <i class="fa-solid fa-pen" aria-hidden="true"></i> Edit Details
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         O. FAQ INTERACTIVE ACCORDION (MUTED LIGHT THEME)
+         ========================================================= -->
+    <section class="section section-muted" id="faq">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="eyebrow"><i class="fa-solid fa-circle-question" aria-hidden="true"></i> Got Questions?</span>
+          <h2 class="section-title">Frequently Asked Questions</h2>
+          <p class="section-subtitle">
+            Clear answers about eligibility, duration, weekly classes, curriculum, projects, and admissions.
+          </p>
+        </div>
+
+        <div class="faq-list reveal" id="faqAccordion">
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-1" id="faq-btn-1">
+              <span>1. Who can join this course?</span>
+              <span class="faq-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1">
+              <div class="faq-panel-inner">
+                <p>Students, beginners, job seekers, and anyone interested in learning modern Frontend or Full Stack (MERN) Web Development can join. A consistent commitment to classes and weekly practice is the main requirement.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-2" id="faq-btn-2">
+              <span>2. What is the minimum qualification?</span>
+              <span class="faq-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2">
+              <div class="faq-panel-inner">
+                <p>The minimum qualification is Matriculation. Basic computer usage knowledge is preferred so you can follow along comfortably during hands-on coding sessions.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-3" id="faq-btn-3">
+              <span>3. Do I need previous programming experience?</span>
+              <span class="faq-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3">
+              <div class="faq-panel-inner">
+                <p>No. The program starts from the very fundamentals (HTML5 and CSS3) and progresses step-by-step through JavaScript, TypeScript, React.js, Next.js, Node.js, Express.js, and MongoDB.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-4" id="faq-btn-4">
+              <span>4. What is the total course duration?</span>
+              <span class="faq-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4">
+              <div class="faq-panel-inner">
+                <p>The complete Full Stack Web Development Program spans 1 Year (12 Months), divided into two 6-month tracks: Track 01 (Frontend) and Track 02 (MERN Stack). Students may also apply for an individual 6-month track.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-5" id="faq-btn-5">
+              <span>5. How many days are classes held per week?</span>
+              <span class="faq-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="faq-panel" id="faq-panel-5" role="region" aria-labelledby="faq-btn-5">
+              <div class="faq-panel-inner">
+                <p>Classes are held 3 days per week (Monday, Wednesday, and Friday). The remaining days are open for self-study, coding practice, and completing weekly assignments.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-6" id="faq-btn-6">
+              <span>6. How long is each class?</span>
+              <span class="faq-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="faq-panel" id="faq-panel-6" role="region" aria-labelledby="faq-btn-6">
+              <div class="faq-panel-inner">
+                <p>Each class session is 2 hours long, giving you 6 scheduled classroom hours per week (approximately 312 scheduled classroom hours over a 52-week estimate, excluding public holidays and breaks).</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-7" id="faq-btn-7">
+              <span>7. What technologies will I learn?</span>
+              <span class="faq-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="faq-panel" id="faq-panel-7" role="region" aria-labelledby="faq-btn-7">
+              <div class="faq-panel-inner">
+                <p>Track 01 covers HTML5, CSS3, Bootstrap 5, JavaScript ES6+, TypeScript, React.js, and Next.js. Track 02 covers Node.js, Express.js, MongoDB, Mongoose, REST APIs, JWT Authentication, cookies, authorization, Git/GitHub, and deployment.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-8" id="faq-btn-8">
+              <span>8. Will I build real-world projects?</span>
+              <span class="faq-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="faq-panel" id="faq-panel-8" role="region" aria-labelledby="faq-btn-8">
+              <div class="faq-panel-inner">
+                <p>Yes. You will build practical projects throughout both tracks including a portfolio website, responsive business site, React dashboard, ecommerce frontend, REST API app, task manager, MERN ecommerce application, and a final full-stack capstone project.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-9" id="faq-btn-9">
+              <span>9. Will I receive a certificate?</span>
+              <span class="faq-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="faq-panel" id="faq-panel-9" role="region" aria-labelledby="faq-btn-9">
+              <div class="faq-panel-inner">
+                <p>Yes. Students who complete the requirements and pass the assessment receive a Frontend Web Developer Certificate after 6 months and a MERN Stack Web Developer Certificate after completing the full 1-year program and final project.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-10" id="faq-btn-10">
+              <span>10. Can I apply for internships after completing the course?</span>
+              <span class="faq-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="faq-panel" id="faq-panel-10" role="region" aria-labelledby="faq-btn-10">
+              <div class="faq-panel-inner">
+                <p>Yes. With consistent practice, a GitHub profile, and deployed projects in your portfolio, you will be prepared to apply for web development internships and junior developer roles. Note that jobs and internships are not guaranteed and depend on your skills and interviews.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-11" id="faq-btn-11">
+              <span>11. Will I learn freelancing skills?</span>
+              <span class="faq-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="faq-panel" id="faq-panel-11" role="region" aria-labelledby="faq-btn-11">
+              <div class="faq-panel-inner">
+                <p>Yes. The program includes freelancing guidance covering portfolio presentation, understanding platforms like Fiverr and Upwork, project scoping, and professional client communication basics.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-12" id="faq-btn-12">
+              <span>12. How can I apply for admission?</span>
+              <span class="faq-icon" aria-hidden="true"><i class="fa-solid fa-plus"></i></span>
+            </button>
+            <div class="faq-panel" id="faq-panel-12" role="region" aria-labelledby="faq-btn-12">
+              <div class="faq-panel-inner">
+                <p>Fill out the Online Admission Form above to prepare and validate your details, then click "Send This Application on WhatsApp" — or reach out directly using the Contact section below to confirm batch timings and fee details.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         P. CONTACT SECTION (STREAMLINED — NO DUPLICATE FORM)
+         ========================================================= -->
+    <section class="section section-light" id="contact">
+      <div class="container">
+        <div class="section-header center reveal">
+          <span class="eyebrow"><i class="fa-solid fa-address-book" aria-hidden="true"></i> Get In Touch</span>
+          <h2 class="section-title">Contact Mianwali Coders Academy</h2>
+          <p class="section-subtitle">
+            Have questions about upcoming batches, class mode, laptop requirements, or fees? Reach out directly.
+          </p>
+        </div>
+
+        <div class="contact-layout">
+          <!-- Direct Contact Cards (Editable Placeholders) -->
+          <!-- Editable Contact Details: Replace placeholder text below with official academy information -->
+          <div class="contact-cards reveal">
+            <article class="contact-card">
+              <span class="contact-icon"><i class="fa-solid fa-location-dot" aria-hidden="true"></i></span>
+              <div>
+                <h3>Academy Address <em class="editable-tag">Editable</em></h3>
+                <p>Enter Full Street Address, Mianwali, Punjab, Pakistan</p>
+              </div>
+            </article>
+
+            <article class="contact-card">
+              <span class="contact-icon"><i class="fa-solid fa-phone" aria-hidden="true"></i></span>
+              <div>
+                <h3>Phone Number <em class="editable-tag">Editable</em></h3>
+                <p>+92 300 0000000 <small>(CHANGE_THIS)</small></p>
+              </div>
+            </article>
+
+            <article class="contact-card">
+              <span class="contact-icon contact-icon-wa"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i></span>
+              <div>
+                <h3>WhatsApp Number <em class="editable-tag">Editable</em></h3>
+                <p>+92 300 0000000 <small>(CHANGE_THIS)</small></p>
+              </div>
+            </article>
+
+            <article class="contact-card">
+              <span class="contact-icon"><i class="fa-solid fa-envelope" aria-hidden="true"></i></span>
+              <div>
+                <h3>Email Address <em class="editable-tag">Editable</em></h3>
+                <p>admissions@example.com <small>(CHANGE_THIS)</small></p>
+              </div>
+            </article>
+
+            <div class="contact-social-card">
+              <h3>Connect on Social Media <em class="editable-tag">Editable</em></h3>
+              <div class="social-row">
+                <a href="https://facebook.com/" class="social-btn" target="_blank" rel="noopener noreferrer" aria-label="Facebook (editable link)">
+                  <i class="fa-brands fa-facebook-f" aria-hidden="true"></i> Facebook
+                </a>
+                <a href="https://instagram.com/" class="social-btn" target="_blank" rel="noopener noreferrer" aria-label="Instagram (editable link)">
+                  <i class="fa-brands fa-instagram" aria-hidden="true"></i> Instagram
+                </a>
+                <a href="https://linkedin.com/" class="social-btn" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (editable link)">
+                  <i class="fa-brands fa-linkedin-in" aria-hidden="true"></i> LinkedIn
+                </a>
+              </div>
+            </div>
+
+            <div class="contact-ctas">
+              <!-- CHANGE_THIS: Controlled centrally by WHATSAPP_NUMBER in js/script.js -->
+              <a href="https://wa.me/923000000000?text=Assalam-o-Alaikum%2C%20I%20would%20like%20information%20about%20Mianwali%20Coders%20Academy." class="btn btn-whatsapp btn-lg js-whatsapp-link" data-wa-message="Assalam-o-Alaikum, I would like information about Mianwali Coders Academy." target="_blank" rel="noopener noreferrer">
+                <i class="fa-brands fa-whatsapp" aria-hidden="true"></i> Chat on WhatsApp
+              </a>
+              <a href="#admission" class="btn btn-primary btn-lg">
+                <i class="fa-solid fa-arrow-up" aria-hidden="true"></i> Go to Admission Form
+              </a>
+            </div>
+          </div>
+
+          <!-- Styled Google Map Placeholder Box -->
+          <div class="map-placeholder reveal reveal-delay-1">
+            <!-- Paste your Google Maps <iframe> embed code here when your official academy location is ready -->
+            <div class="map-inner">
+              <div class="map-grid-bg" aria-hidden="true"></div>
+              <div class="map-content">
+                <span class="map-pin"><i class="fa-solid fa-map-location-dot" aria-hidden="true"></i></span>
+                <h3>Google Map Location Placeholder</h3>
+                <p>Mianwali, Punjab, Pakistan</p>
+                <span class="map-hint">Replace this container with your official Google Maps <code>&lt;iframe&gt;</code> embed code later.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       Q. FOOTER (DARK THEME)
+       ========================================================= -->
+  <footer class="footer section-dark">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Brand Summary -->
+        <div class="footer-brand-col">
+          <a href="#home" class="brand footer-brand" aria-label="Mianwali Coders Academy Home">
+            <span class="brand-mark" aria-hidden="true">
+              <svg width="36" height="36" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <rect width="40" height="40" rx="10" fill="#1E293B"/>
+                <rect x="1" y="1" width="38" height="38" rx="9" stroke="#38BDF8" stroke-opacity="0.4" stroke-width="1.5"/>
+                <path d="M14.5 13.5L8 20L14.5 26.5" stroke="#38BDF8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M25.5 13.5L32 20L25.5 26.5" stroke="#38BDF8" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M22.2 11L17.8 29" stroke="#2563EB" stroke-width="2.6" stroke-linecap="round"/>
+              </svg>
+            </span>
+            <span class="brand-text">
+              <span class="brand-name">Mianwali Coders</span>
+              <span class="brand-sub">Academy</span>
+            </span>
+          </a>
+          <p class="footer-tagline">Learn Today, Build Tomorrow.</p>
+          <p class="footer-desc">
+            Practical, career-focused training in Frontend and MERN Stack Web Development for beginners and aspiring software developers.
+          </p>
+          <div class="footer-socials">
+            <a href="https://facebook.com/" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fa-brands fa-facebook-f" aria-hidden="true"></i></a>
+            <a href="https://instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fa-brands fa-instagram" aria-hidden="true"></i></a>
+            <a href="https://linkedin.com/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in" aria-hidden="true"></i></a>
+            <a href="https://github.com/AzizullahCodes" target="_blank" rel="noopener noreferrer" aria-label="GitHub"><i class="fa-brands fa-github" aria-hidden="true"></i></a>
+          </div>
+        </div>
+
+        <!-- Quick Links -->
+        <div class="footer-col">
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About Academy</a></li>
+            <li><a href="#projects">Student Projects</a></li>
+            <li><a href="#instructor">Instructor</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#admission">Apply Online</a></li>
+          </ul>
+        </div>
+
+        <!-- Our Courses -->
+        <div class="footer-col">
+          <h4>Our Courses</h4>
+          <ul>
+            <li><a href="#courses">Full Stack Program (1 Year)</a></li>
+            <li><a href="#courses">Frontend Track (6 Months)</a></li>
+            <li><a href="#courses">MERN Stack Track (6 Months)</a></li>
+            <li><a href="#certificates">Certificates</a></li>
+            <li><a href="#program-info">Schedule &amp; Eligibility</a></li>
+          </ul>
+        </div>
+
+        <!-- Career Resources -->
+        <div class="footer-col">
+          <h4>Career Resources</h4>
+          <ul>
+            <li><a href="#roadmap">12-Month Roadmap</a></li>
+            <li><a href="#careers">Global Opportunities</a></li>
+            <li><a href="#salaries">Salary Guide (2026)</a></li>
+            <li><a href="#skills">Required Skills</a></li>
+            <li><a href="#contact">Contact Office</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Mianwali Coders Academy. All Rights Reserved.</p>
+        <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">
+          <i class="fa-solid fa-arrow-up" aria-hidden="true"></i> Back to Top
+        </button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Fixed Floating WhatsApp Quick-Chat Button -->
+  <!-- CHANGE_THIS: Controlled centrally by WHATSAPP_NUMBER in js/script.js -->
+  <a href="https://wa.me/923000000000?text=Assalam-o-Alaikum%2C%20I%20have%20a%20question%20about%20admissions%20at%20Mianwali%20Coders%20Academy." class="floating-whatsapp js-whatsapp-link" data-wa-message="Assalam-o-Alaikum, I have a question about admissions at Mianwali Coders Academy." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+    <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+    <span class="floating-wa-tooltip">Ask on WhatsApp</span>
+  </a>
+
+  <!-- =========================================================
+       REUSABLE MODAL 1: COURSE DETAILS MODAL
+       ========================================================= -->
+  <div class="modal-backdrop" id="courseModal" role="dialog" aria-modal="true" aria-labelledby="courseModalTitle" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="track-pill track-pill-accent" id="courseModalTrack">Track</span>
+          <h3 id="courseModalTitle">Course Title</h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="courseModal" aria-label="Close course details">
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+      </div>
+      <div class="modal-body" id="courseModalBody">
+        <p class="modal-summary" id="courseModalSummary"></p>
+        <div class="modal-meta-bar">
+          <span><i class="fa-regular fa-clock" aria-hidden="true"></i> <strong id="courseModalDuration"></strong></span>
+          <span><i class="fa-solid fa-briefcase" aria-hidden="true"></i> <strong id="courseModalCareer"></strong></span>
+        </div>
+        <div class="modal-section">
+          <h4>Technologies You Will Learn</h4>
+          <div class="tag-list" id="courseModalTech"></div>
+        </div>
+        <div class="modal-two-col">
+          <div class="modal-section">
+            <h4>Practical Projects</h4>
+            <ul class="check-list" id="courseModalProjects"></ul>
+          </div>
+          <div class="modal-section">
+            <h4>Learning Outcomes</h4>
+            <ul class="check-list check-list-blue" id="courseModalOutcomes"></ul>
+          </div>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button type="button" class="btn btn-outline-dark" data-close-modal="courseModal">Close</button>
+        <button type="button" class="btn btn-primary" id="enrollTrackBtn">
+          <i class="fa-solid fa-user-plus" aria-hidden="true"></i> Enroll in This Track
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       REUSABLE MODAL 2: PROJECT DETAILS MODAL
+       ========================================================= -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="projectModalTitle" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="track-pill" id="projectModalCategory">Project</span>
+          <h3 id="projectModalTitle">Project Title</h3>
+        </div>
+        <button type="button" class="modal-close" data-close-modal="projectModal" aria-label="Close project details">
+          <i class="fa-solid fa-xmark" aria-hidden="true"></i>
+        </button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-summary" id="projectModalScope"></p>
+        <div class="modal-section">
+          <h4>Key Features Students Build</h4>
+          <ul class="check-list check-list-blue" id="projectModalFeatures"></ul>
+        </div>
+        <div class="modal-section">
+          <h4>Tech Stack</h4>
+          <div class="tag-list" id="projectModalTech"></div>
+        </div>
+        <div class="modal-note">
+          <i class="fa-solid fa-circle-info" aria-hidden="true"></i>
+          <span>Editable placeholder links: update Demo and GitHub URLs in <code>js/script.js</code> once student projects are published.</span>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <a href="#projects" id="projectModalDemo" class="btn btn-outline-dark" target="_blank" rel="noopener noreferrer">
+          <i class="fa-solid fa-arrow-up-right-from-square" aria-hidden="true"></i> Demo Preview (Editable)
+        </a>
+        <a href="https://github.com/AzizullahCodes" id="projectModalGithub" class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+          <i class="fa-brands fa-github" aria-hidden="true"></i> GitHub Repo (Editable)
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Script -->
+  <script src="js/script.js"></script>
+</body>
+</html>
