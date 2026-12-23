@@ -1,0 +1,1076 @@
+/* =====================================================================
+   Mianwali Coders Academy — Emerald & Lime Redesign Theme
+   Inspired by modern Pakistani Coding Academy visual identity
+   Preserves 100% of existing features, layout hooks, and JS interactivity
+   ===================================================================== */
+
+:root {
+  /* Core Emerald & Lime Palette */
+  --em-deep: #063B23;
+  --em-forest: #084C2E;
+  --em-green: #0E6B3E;
+  --em-accent: #149A48;
+  --em-lime: #72D538;
+  --em-lime-hover: #62C32A;
+  --em-lime-soft: #EBF9E2;
+  --em-mint-bg: #F3FAF5;
+  --em-mint-soft: #E6F5EB;
+  --em-cream: #FAFDF9;
+  --em-gold: #F59E0B;
+  --em-border: #D4E6DA;
+  --em-border-strong: #B8D4C2;
+  --em-text: #063620;
+  --em-muted: #466052;
+
+  /* Override Original Design Tokens Across All Existing Sections */
+  --color-primary: #063B23;
+  --color-secondary: #0D4A2E;
+  --color-accent: #118A43;
+  --color-accent-dark: #0A6B32;
+  --color-accent-soft: #E9F7EE;
+  --color-highlight: #72D538;
+  --color-highlight-soft: rgba(114, 213, 56, 0.16);
+  --color-bg: #F3FAF5;
+  --color-surface: #FFFFFF;
+  --color-surface-alt: #EDF7F0;
+  --color-text: #063620;
+  --color-muted: #476254;
+  --color-border: #D5E6DB;
+  --color-border-strong: #B6D3C0;
+  --color-dark-surface: rgba(8, 76, 46, 0.72);
+  --color-dark-border: rgba(114, 213, 56, 0.24);
+  --color-dark-muted: #CBE4D5;
+  --color-dark-text: #EFFBF3;
+
+  --shadow-glow: 0 10px 26px rgba(17, 138, 67, 0.28);
+  --topbar-height: 36px;
+}
+
+/* Smooth page background & typography */
+body {
+  background-color: var(--em-mint-bg);
+  color: var(--em-text);
+}
+
+html {
+  scroll-padding-top: calc(var(--nav-height) + var(--topbar-height));
+}
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--em-deep);
+}
+
+/* ---------------------------------------------------------------------
+   1. TOP FOREST-GREEN ANNOUNCEMENT BAR
+   --------------------------------------------------------------------- */
+.em-topbar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 1010;
+  height: var(--topbar-height);
+  background: var(--em-forest);
+  color: #FFFFFF;
+  font-size: 0.78rem;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.em-topbar-inner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.em-topbar-left {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  min-width: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.em-crescent-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.14);
+  color: #FFFFFF;
+  font-size: 0.66rem;
+  flex-shrink: 0;
+}
+
+.em-topbar-link {
+  color: #8FF258;
+  font-weight: 700;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  transition: color 0.2s ease;
+}
+
+.em-topbar-link:hover {
+  color: #FFFFFF;
+}
+
+.em-topbar-right {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-shrink: 0;
+}
+
+.em-topbar-contact {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  color: #DCF2E4;
+  font-weight: 500;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.em-topbar-contact:hover {
+  color: #FFFFFF;
+}
+
+.em-topbar-socials {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding-left: 0.75rem;
+  border-left: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.em-topbar-socials a {
+  color: #DCF2E4;
+  font-size: 0.78rem;
+  transition: color 0.2s ease;
+}
+
+.em-topbar-socials a:hover {
+  color: #8FF258;
+}
+
+/* ---------------------------------------------------------------------
+   2. CRISP WHITE STICKY NAVBAR (MATCHING REFERENCE)
+   --------------------------------------------------------------------- */
+.navbar {
+  top: var(--topbar-height);
+  background: rgba(255, 255, 255, 0.96);
+  border-bottom: 1px solid var(--em-border);
+  box-shadow: 0 4px 16px rgba(6, 59, 35, 0.06);
+}
+
+.navbar.scrolled {
+  background: #FFFFFF;
+  border-bottom-color: var(--em-border-strong);
+  box-shadow: 0 8px 24px rgba(6, 59, 35, 0.1);
+}
+
+.navbar .brand-name {
+  color: var(--em-deep);
+  font-size: 1.12rem;
+}
+
+.navbar .brand-sub {
+  color: var(--em-accent);
+  font-size: 0.66rem;
+  letter-spacing: 0.11em;
+}
+
+.navbar .nav-link {
+  color: var(--em-deep);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.navbar .nav-link:hover {
+  color: var(--em-accent);
+  background: var(--em-mint-soft);
+}
+
+.navbar .nav-link.active {
+  color: var(--em-forest);
+  background: var(--em-lime-soft);
+  position: relative;
+}
+
+.navbar .nav-link.active::after {
+  content: '';
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--em-accent);
+  margin-left: 0.2rem;
+}
+
+.navbar .dropdown-menu {
+  background: #FFFFFF;
+  border: 1px solid var(--em-border-strong);
+  box-shadow: 0 18px 36px rgba(6, 59, 35, 0.14);
+}
+
+.navbar .dropdown-link {
+  color: var(--em-deep);
+}
+
+.navbar .dropdown-link i {
+  color: var(--em-accent);
+}
+
+.navbar .dropdown-link:hover {
+  background: var(--em-mint-soft);
+  color: var(--em-forest);
+}
+
+.navbar .nav-toggle {
+  background: var(--em-mint-soft);
+  border-color: var(--em-border-strong);
+}
+
+.navbar .hamburger-bar {
+  background: var(--em-deep);
+}
+
+.em-nav-cta-group {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.em-nav-wa-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 40px;
+  padding: 0.45rem 0.9rem;
+  border-radius: 9px;
+  border: 1.5px solid var(--em-border-strong);
+  background: #FFFFFF;
+  color: var(--em-forest);
+  font-size: 0.85rem;
+  font-weight: 700;
+  white-space: nowrap;
+  transition: all 0.22s ease;
+}
+
+.em-nav-wa-btn i {
+  color: #16A34A;
+  font-size: 1rem;
+}
+
+.em-nav-wa-btn:hover {
+  border-color: #16A34A;
+  background: #ECFDF3;
+  color: #14532D;
+  transform: translateY(-1px);
+}
+
+/* Signature Vibrant Lime-Green Primary Button */
+.btn-primary {
+  background: linear-gradient(180deg, #7EE041 0%, #62C82E 100%);
+  color: #05331E;
+  border: 1.5px solid #52B422;
+  font-weight: 700;
+  box-shadow: 0 6px 18px rgba(98, 200, 46, 0.34);
+}
+
+.btn-primary:hover {
+  background: linear-gradient(180deg, #6FD333 0%, #52B422 100%);
+  color: #042817;
+  box-shadow: 0 10px 24px rgba(82, 180, 34, 0.42);
+}
+
+/* Secondary Outlined Button on Light Surfaces */
+.em-btn-outline-green {
+  background: #FFFFFF;
+  color: var(--em-deep);
+  border: 1.5px solid var(--em-border-strong);
+  font-weight: 700;
+  box-shadow: 0 2px 8px rgba(6, 59, 35, 0.06);
+}
+
+.em-btn-outline-green:hover {
+  background: var(--em-mint-soft);
+  border-color: var(--em-accent);
+  color: var(--em-forest);
+}
+
+/* ---------------------------------------------------------------------
+   3. BRIGHT EMERALD & CREAM HERO SECTION (MATCHING PHOTO)
+   --------------------------------------------------------------------- */
+.hero.em-hero {
+  background:
+    radial-gradient(circle at 82% 28%, rgba(114, 213, 56, 0.22) 0%, transparent 44%),
+    radial-gradient(circle at 12% 88%, rgba(20, 154, 72, 0.12) 0%, transparent 46%),
+    linear-gradient(165deg, #FBFEFB 0%, #F1FAF4 52%, #E3F4E9 100%);
+  color: var(--em-text);
+  min-height: auto;
+  padding-top: calc(var(--nav-height) + var(--topbar-height) + 1.9rem);
+  padding-bottom: 4.5rem;
+  overflow: hidden;
+  border-bottom: 1px solid var(--em-border);
+}
+
+/* Subtle Islamic Geometric Pattern Accent on Right */
+.em-hero-pattern {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 340px;
+  height: 340px;
+  background-image:
+    radial-gradient(circle at 75% 25%, rgba(14, 107, 62, 0.09) 2px, transparent 2px),
+    linear-gradient(45deg, rgba(114, 213, 56, 0.08) 25%, transparent 25%),
+    linear-gradient(-45deg, rgba(14, 107, 62, 0.06) 25%, transparent 25%);
+  background-size: 28px 28px;
+  mask-image: radial-gradient(circle at top right, rgba(0, 0, 0, 0.9), transparent 72%);
+  -webkit-mask-image: radial-gradient(circle at top right, rgba(0, 0, 0, 0.9), transparent 72%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+/* Subtle Emerald Wave at Bottom */
+.em-hero-wave {
+  position: absolute;
+  left: -5%;
+  right: -5%;
+  bottom: -2px;
+  height: 92px;
+  background: radial-gradient(ellipse 65% 100% at 78% 100%, rgba(14, 107, 62, 0.14) 0%, transparent 70%);
+  pointer-events: none;
+  z-index: 0;
+}
+
+.em-hero-badge-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.42rem 0.95rem;
+  border-radius: 999px;
+  background: #FFFFFF;
+  border: 1px solid var(--em-border-strong);
+  color: var(--em-forest);
+  font-size: 0.82rem;
+  font-weight: 700;
+  box-shadow: 0 3px 10px rgba(6, 59, 35, 0.07);
+  margin-bottom: 1.1rem;
+}
+
+.em-hero-badge-pill i {
+  color: var(--em-accent);
+}
+
+.em-hero .hero-title {
+  color: var(--em-deep);
+  font-size: clamp(2.45rem, 5vw, 3.85rem);
+  font-weight: 800;
+  line-height: 1.09;
+  letter-spacing: -0.03em;
+  margin-bottom: 1.1rem;
+}
+
+.em-highlight-word {
+  color: var(--em-accent);
+  position: relative;
+  display: inline-block;
+}
+
+.em-highlight-word::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -4px;
+  height: 6px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #72D538 0%, #149A48 100%);
+  opacity: 0.72;
+}
+
+.em-hero .hero-subtitle {
+  color: var(--em-muted);
+  font-size: clamp(1rem, 1.45vw, 1.14rem);
+  line-height: 1.68;
+  max-width: 540px;
+  margin-bottom: 1.65rem;
+}
+
+.em-hero .hero-actions {
+  margin-bottom: 1.7rem;
+}
+
+/* Social Proof + Trust Row Under Buttons */
+.em-hero-proof {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.25rem;
+  margin-bottom: 1.35rem;
+}
+
+.em-proof-group {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.em-avatar-stack {
+  display: flex;
+  align-items: center;
+}
+
+.em-avatar-circle {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 2px solid #FFFFFF;
+  margin-left: -10px;
+  display: grid;
+  place-items: center;
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: #FFFFFF;
+  box-shadow: 0 2px 6px rgba(6, 59, 35, 0.16);
+}
+
+.em-avatar-circle:first-child {
+  margin-left: 0;
+}
+
+.av-1 { background: #084C2E; }
+.av-2 { background: #149A48; }
+.av-3 { background: #0E7490; }
+.av-4 { background: #D97706; }
+
+.em-proof-text {
+  line-height: 1.25;
+}
+
+.em-proof-stars {
+  color: var(--em-gold);
+  font-size: 0.72rem;
+  margin-bottom: 1px;
+}
+
+.em-proof-text strong {
+  display: block;
+  font-size: 0.86rem;
+  color: var(--em-deep);
+}
+
+.em-proof-text span {
+  font-size: 0.74rem;
+  color: var(--em-muted);
+}
+
+.em-proof-divider {
+  width: 1px;
+  height: 34px;
+  background: var(--em-border-strong);
+}
+
+.em-proof-shield {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.em-proof-shield i {
+  font-size: 1.35rem;
+  color: var(--em-accent);
+}
+
+.em-hero .hero-badge {
+  background: #FFFFFF;
+  border-color: var(--em-border-strong);
+  color: var(--em-deep);
+  box-shadow: 0 2px 6px rgba(6, 59, 35, 0.05);
+  font-weight: 600;
+}
+
+.em-hero .hero-badge i {
+  color: var(--em-accent);
+}
+
+/* Right Hero Photo Stage + Floating White Cards */
+.em-hero-visual {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+}
+
+.em-photo-stage {
+  position: relative;
+  width: 100%;
+  max-width: 100%;
+  min-width: 0;
+  padding: 1.1rem 0.6rem 1.4rem;
+}
+
+.em-photo-frame {
+  position: relative;
+  border-radius: 24px;
+  overflow: hidden;
+  border: 4px solid #FFFFFF;
+  box-shadow: 0 26px 56px rgba(6, 59, 35, 0.22);
+  background: #084C2E;
+  aspect-ratio: 4 / 3;
+}
+
+.em-hero-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+
+/* Fallback if photo is missing */
+.em-photo-fallback {
+  width: 100%;
+  height: 100%;
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: #FFFFFF;
+  background: linear-gradient(135deg, #063B23 0%, #0E6B3E 100%);
+}
+
+/* Crisp White Floating Badges Around Hero Photo */
+.em-float-card {
+  position: absolute;
+  z-index: 4;
+  background: #FFFFFF;
+  border: 1px solid var(--em-border);
+  border-radius: 14px;
+  padding: 0.65rem 0.9rem;
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  box-shadow: 0 14px 30px rgba(6, 59, 35, 0.16);
+  animation: floatY 5.5s ease-in-out infinite;
+}
+
+.em-float-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  display: grid;
+  place-items: center;
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+
+.fi-gold { background: #FEF3C7; color: #D97706; }
+.fi-green { background: #E7F7EE; color: #0E6B3E; }
+.fi-lime { background: #EBF9E2; color: #2D8A1E; }
+
+.em-float-copy {
+  line-height: 1.25;
+}
+
+.em-float-copy strong {
+  display: block;
+  font-size: 0.82rem;
+  color: var(--em-deep);
+  white-space: nowrap;
+}
+
+.em-float-copy span {
+  font-size: 0.7rem;
+  color: var(--em-muted);
+  white-space: nowrap;
+}
+
+.em-fc-cert {
+  top: -0.25rem;
+  left: -1rem;
+}
+
+.em-fc-city {
+  top: 0.6rem;
+  right: -0.5rem;
+  animation-delay: -1.5s;
+}
+
+.em-fc-projects {
+  bottom: 0.35rem;
+  left: -0.65rem;
+  animation-delay: -2.5s;
+}
+
+.em-fc-freelance {
+  bottom: 2.2rem;
+  right: -0.9rem;
+  background: linear-gradient(135deg, #8CE853 0%, #58C629 100%);
+  border-color: #4EB822;
+  animation-delay: -1s;
+}
+
+.em-fc-freelance .em-float-copy strong {
+  color: #05331E;
+}
+
+.em-fc-freelance .em-float-copy span {
+  color: #0A4D2D;
+}
+
+.em-fc-freelance .em-float-icon {
+  background: rgba(255, 255, 255, 0.78);
+  color: #064026;
+}
+
+/* ---------------------------------------------------------------------
+   4. OVERLAPPING FLOATING 4-CARD STATS STRIP (MATCHING PHOTO)
+   --------------------------------------------------------------------- */
+.em-stats-float-wrap {
+  position: relative;
+  z-index: 6;
+  margin-top: -3.15rem;
+  padding-bottom: 1.2rem;
+}
+
+.em-stats-float-bar {
+  background: #FFFFFF;
+  border: 1px solid var(--em-border);
+  border-radius: 18px;
+  box-shadow: 0 18px 42px rgba(6, 59, 35, 0.12);
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  overflow: hidden;
+}
+
+.em-stat-tile {
+  padding: 1.2rem 1.25rem;
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  border-right: 1px solid #E8F1EB;
+}
+
+.em-stat-tile:last-child {
+  border-right: none;
+}
+
+.em-stat-ic {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background: var(--em-lime-soft);
+  color: var(--em-forest);
+  display: grid;
+  place-items: center;
+  font-size: 1.2rem;
+  flex-shrink: 0;
+}
+
+.em-stat-val {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 1.28rem;
+  font-weight: 800;
+  color: var(--em-deep);
+  line-height: 1.15;
+}
+
+.em-stat-lbl {
+  display: block;
+  font-size: 0.76rem;
+  color: var(--em-muted);
+  font-weight: 500;
+}
+
+/* ---------------------------------------------------------------------
+   5. COLOR-CODED COURSE TRACK VISUAL BANNERS
+   --------------------------------------------------------------------- */
+.em-course-banner {
+  border-radius: 12px;
+  padding: 1.35rem 1.2rem;
+  margin-bottom: 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  color: #FFFFFF;
+  position: relative;
+  overflow: hidden;
+}
+
+.em-course-banner::after {
+  content: '';
+  position: absolute;
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.12);
+  top: -40px;
+  right: -30px;
+}
+
+.em-cb-frontend {
+  background: linear-gradient(135deg, #EA580C 0%, #F59E0B 100%);
+}
+
+.em-cb-mern {
+  background: linear-gradient(135deg, #064026 0%, #149A48 100%);
+}
+
+.em-cb-badge {
+  display: inline-block;
+  background: rgba(255, 255, 255, 0.22);
+  color: #FFFFFF;
+  font-size: 0.68rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  padding: 0.22rem 0.6rem;
+  border-radius: 6px;
+  margin-bottom: 0.4rem;
+}
+
+.em-cb-title {
+  font-size: 1.12rem;
+  font-weight: 800;
+  color: #FFFFFF !important;
+  line-height: 1.25;
+}
+
+.em-cb-icons {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 2rem;
+  opacity: 0.95;
+  flex-shrink: 0;
+}
+
+.course-card {
+  border-color: var(--em-border);
+  box-shadow: 0 10px 28px rgba(6, 59, 35, 0.06);
+}
+
+.course-card-featured {
+  border-color: var(--em-accent);
+  box-shadow: 0 14px 34px rgba(17, 138, 67, 0.14);
+}
+
+/* ---------------------------------------------------------------------
+   6. DEEP FOREST-GREEN NEXT BATCH URGENCY BANNER (LIKE BOTTOM OF PHOTO)
+   --------------------------------------------------------------------- */
+.em-batch-banner {
+  background:
+    radial-gradient(circle at 12% 50%, rgba(114, 213, 56, 0.22) 0%, transparent 45%),
+    radial-gradient(circle at 88% 30%, rgba(20, 154, 72, 0.3) 0%, transparent 42%),
+    linear-gradient(110deg, #05331E 0%, #084C2E 60%, #063B23 100%);
+  color: #FFFFFF;
+  padding: 1.55rem 0;
+  border-top: 2px solid var(--em-lime);
+  border-bottom: 2px solid #042817;
+}
+
+.em-batch-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+.em-batch-copy h3 {
+  color: #FFFFFF;
+  font-size: 1.35rem;
+  font-weight: 800;
+  margin-bottom: 0.2rem;
+}
+
+.em-batch-copy h3 span {
+  color: #8FF258;
+}
+
+.em-batch-copy p {
+  font-size: 0.86rem;
+  color: #CBE4D5;
+  margin: 0;
+}
+
+.em-batch-pills {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.em-countdown-box {
+  background: #FFFFFF;
+  color: var(--em-deep);
+  border-radius: 10px;
+  padding: 0.45rem 0.78rem;
+  min-width: 60px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.18);
+}
+
+.em-countdown-box strong {
+  display: block;
+  font-family: var(--font-heading);
+  font-size: 1.15rem;
+  font-weight: 800;
+  line-height: 1.1;
+}
+
+.em-countdown-box span {
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: var(--em-muted);
+}
+
+.em-batch-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.7rem;
+}
+
+/* ---------------------------------------------------------------------
+   7. DARK SECTIONS (ROADMAP, STATS, FOOTER) IN RICH PAKISTANI EMERALD
+   --------------------------------------------------------------------- */
+.section-dark {
+  background:
+    radial-gradient(circle at 80% 15%, rgba(114, 213, 56, 0.11) 0%, transparent 45%),
+    linear-gradient(160deg, #063B23 0%, #084C2E 58%, #042817 100%);
+}
+
+.eyebrow-dark {
+  color: #8FF258;
+  background: rgba(114, 213, 56, 0.14);
+  border-color: rgba(114, 213, 56, 0.34);
+}
+
+.timeline-line {
+  background: rgba(114, 213, 56, 0.25);
+}
+
+.timeline-progress {
+  background: linear-gradient(180deg, #72D538 0%, #149A48 100%);
+}
+
+.timeline-node {
+  border-color: #72D538;
+  background: #063B23;
+}
+
+.footer.section-dark {
+  background: linear-gradient(180deg, #063B23 0%, #042616 100%);
+  border-top: 3px solid var(--em-lime);
+}
+
+.footer .brand-name {
+  color: #FFFFFF;
+}
+
+.footer .brand-sub {
+  color: #8FF258;
+}
+
+.footer-socials a:hover,
+.back-to-top:hover {
+  background: var(--em-lime);
+  color: #05331E;
+  border-color: var(--em-lime);
+}
+
+/* Live Code Preview Card inside About Section */
+.em-inline-code-card {
+  margin-top: 1.15rem;
+  border-radius: 14px;
+  overflow: hidden;
+  border: 1px solid #0E6B3E;
+  box-shadow: 0 12px 28px rgba(6, 59, 35, 0.16);
+}
+
+.em-inline-code-card .code-window {
+  background: #06291A;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+}
+
+.em-inline-code-card .window-topbar {
+  background: #084127;
+}
+
+/* ---------------------------------------------------------------------
+   8. RESPONSIVE OVERRIDES (ZERO OVERFLOW ON 320PX–1440PX)
+   --------------------------------------------------------------------- */
+@media (max-width: 1080px) {
+  .em-fc-cert { left: 0; }
+  .em-fc-city { right: 0; }
+  .em-fc-projects { left: 0; }
+  .em-fc-freelance { right: 0; }
+
+  .em-stats-float-bar {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .em-stat-tile:nth-child(2) {
+    border-right: none;
+  }
+
+  .em-stat-tile:nth-child(1),
+  .em-stat-tile:nth-child(2) {
+    border-bottom: 1px solid #E8F1EB;
+  }
+}
+
+@media (max-width: 992px) {
+  .em-topbar-right {
+    display: none;
+  }
+
+  .em-topbar-left {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .navbar .nav-menu {
+    background: #FFFFFF;
+    border-left-color: var(--em-border-strong);
+  }
+
+  .navbar .dropdown-menu {
+    background: var(--em-mint-soft);
+  }
+
+  .em-nav-cta-group {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .em-nav-wa-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .em-hero {
+    padding-top: calc(var(--nav-height) + var(--topbar-height) + 1.8rem);
+    padding-bottom: 4.5rem;
+  }
+
+  .em-float-card {
+    animation: none;
+    padding: 0.5rem 0.7rem;
+  }
+
+  .em-fc-cert,
+  .em-fc-city,
+  .em-fc-projects,
+  .em-fc-freelance {
+    position: static;
+  }
+
+  .em-mobile-badges-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 0.6rem;
+    margin-top: 0.8rem;
+  }
+}
+
+@media (min-width: 993px) {
+  .em-mobile-badges-grid {
+    display: contents;
+  }
+}
+
+@media (max-width: 640px) {
+  .em-topbar {
+    font-size: 0.72rem;
+  }
+
+  .em-topbar-extra {
+    display: none;
+  }
+
+  .em-topbar-left {
+    justify-content: center;
+    gap: 0.45rem;
+  }
+
+  .navbar .brand-name {
+    font-size: 0.96rem;
+  }
+
+  .navbar .brand-sub {
+    font-size: 0.56rem;
+    letter-spacing: 0.08em;
+  }
+
+  .em-float-copy strong,
+  .em-float-copy span {
+    white-space: normal;
+  }
+
+  .em-photo-stage {
+    padding: 0.5rem 0 0;
+  }
+
+  .em-hero-proof {
+    gap: 0.8rem;
+  }
+
+  .em-proof-divider {
+    display: none;
+  }
+
+  .em-stats-float-wrap {
+    margin-top: -2rem;
+  }
+
+  .em-stats-float-bar {
+    grid-template-columns: 1fr;
+  }
+
+  .em-stat-tile {
+    border-right: none;
+    border-bottom: 1px solid #E8F1EB;
+    padding: 0.95rem 1.1rem;
+  }
+
+  .em-stat-tile:last-child {
+    border-bottom: none;
+  }
+
+  .em-mobile-badges-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .em-batch-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .em-batch-actions {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .em-batch-actions .btn {
+    width: 100%;
+  }
+}
